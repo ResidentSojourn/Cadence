@@ -130,6 +130,7 @@ GameObject:
   - component: {fileID: 15673387}
   - component: {fileID: 15673389}
   - component: {fileID: 15673388}
+  - component: {fileID: 15673390}
   m_Layer: 9
   m_Name: Wall (103)
   m_TagString: Wall
@@ -258,6 +259,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &15673390
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 15673386}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &15806554
 GameObject:
   m_ObjectHideFlags: 0
@@ -269,6 +286,7 @@ GameObject:
   - component: {fileID: 15806555}
   - component: {fileID: 15806557}
   - component: {fileID: 15806556}
+  - component: {fileID: 15806558}
   m_Layer: 9
   m_Name: Wall (67)
   m_TagString: Wall
@@ -397,6 +415,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &15806558
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 15806554}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &20022822
 GameObject:
   m_ObjectHideFlags: 0
@@ -408,6 +442,7 @@ GameObject:
   - component: {fileID: 20022823}
   - component: {fileID: 20022825}
   - component: {fileID: 20022824}
+  - component: {fileID: 20022826}
   m_Layer: 9
   m_Name: Wall (90)
   m_TagString: Wall
@@ -536,6 +571,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &20022826
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 20022822}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &23509619
 GameObject:
   m_ObjectHideFlags: 0
@@ -547,6 +598,7 @@ GameObject:
   - component: {fileID: 23509620}
   - component: {fileID: 23509622}
   - component: {fileID: 23509621}
+  - component: {fileID: 23509623}
   m_Layer: 9
   m_Name: Wall (49)
   m_TagString: Wall
@@ -675,6 +727,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &23509623
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 23509619}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &27799164
 GameObject:
   m_ObjectHideFlags: 0
@@ -869,6 +937,7 @@ GameObject:
   - component: {fileID: 54216375}
   - component: {fileID: 54216377}
   - component: {fileID: 54216376}
+  - component: {fileID: 54216378}
   m_Layer: 9
   m_Name: Wall (16)
   m_TagString: Wall
@@ -997,6 +1066,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &54216378
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 54216374}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &67469588
 GameObject:
   m_ObjectHideFlags: 0
@@ -1193,6 +1278,7 @@ GameObject:
   - component: {fileID: 73307085}
   - component: {fileID: 73307087}
   - component: {fileID: 73307086}
+  - component: {fileID: 73307088}
   m_Layer: 9
   m_Name: Wall (33)
   m_TagString: Wall
@@ -1321,6 +1407,57 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &73307088
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 73307084}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
+--- !u!1 &89166053
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 89166054}
+  m_Layer: 0
+  m_Name: Gates
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &89166054
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 89166053}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -31.92843, y: 55.13717, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1437322262}
+  - {fileID: 928930843}
+  - {fileID: 1398539274}
+  - {fileID: 153150488}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &96134745 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5218916517694308656, guid: 308b2aac74ab0184c9022a7d0b9d1d3f, type: 3}
@@ -1337,6 +1474,7 @@ GameObject:
   - component: {fileID: 116021476}
   - component: {fileID: 116021478}
   - component: {fileID: 116021477}
+  - component: {fileID: 116021479}
   m_Layer: 9
   m_Name: Wall (55)
   m_TagString: Wall
@@ -1465,6 +1603,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &116021479
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 116021475}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &122501581
 GameObject:
   m_ObjectHideFlags: 0
@@ -1476,6 +1630,7 @@ GameObject:
   - component: {fileID: 122501582}
   - component: {fileID: 122501584}
   - component: {fileID: 122501583}
+  - component: {fileID: 122501585}
   m_Layer: 9
   m_Name: Wall (87)
   m_TagString: Wall
@@ -1604,6 +1759,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &122501585
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 122501581}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &126249448 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1955498777900898413, guid: c4d029aec3ce0e7bab6e9dd589ba0e0f, type: 3}
@@ -1625,6 +1796,7 @@ GameObject:
   - component: {fileID: 139134102}
   - component: {fileID: 139134104}
   - component: {fileID: 139134103}
+  - component: {fileID: 139134105}
   m_Layer: 9
   m_Name: Wall (91)
   m_TagString: Wall
@@ -1753,6 +1925,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &139134105
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 139134101}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &143144411
 GameObject:
   m_ObjectHideFlags: 0
@@ -1764,6 +1952,7 @@ GameObject:
   - component: {fileID: 143144412}
   - component: {fileID: 143144414}
   - component: {fileID: 143144413}
+  - component: {fileID: 143144415}
   m_Layer: 9
   m_Name: Wall (8)
   m_TagString: Wall
@@ -1892,6 +2081,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &143144415
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 143144411}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &146172193
 GameObject:
   m_ObjectHideFlags: 0
@@ -1903,6 +2108,7 @@ GameObject:
   - component: {fileID: 146172194}
   - component: {fileID: 146172196}
   - component: {fileID: 146172195}
+  - component: {fileID: 146172197}
   m_Layer: 9
   m_Name: Wall (58)
   m_TagString: Wall
@@ -2031,6 +2237,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &146172197
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 146172193}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &153150487
 GameObject:
   m_ObjectHideFlags: 0
@@ -2042,8 +2264,8 @@ GameObject:
   - component: {fileID: 153150488}
   - component: {fileID: 153150490}
   - component: {fileID: 153150489}
-  m_Layer: 9
-  m_Name: Wall (62)
+  m_Layer: 11
+  m_Name: Enemy Wall 4
   m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2058,11 +2280,11 @@ Transform:
   m_GameObject: {fileID: 153150487}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 28.09, y: 48.5246, z: 0}
+  m_LocalPosition: {x: 59.91624, y: -5.5466995, z: 0}
   m_LocalScale: {x: 4.888861, y: 0.7474445, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 503992380}
+  m_Father: {fileID: 89166054}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!61 &153150489
 BoxCollider2D:
@@ -2181,6 +2403,7 @@ GameObject:
   - component: {fileID: 191060310}
   - component: {fileID: 191060312}
   - component: {fileID: 191060311}
+  - component: {fileID: 191060313}
   m_Layer: 9
   m_Name: Wall (81)
   m_TagString: Wall
@@ -2309,6 +2532,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &191060313
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 191060309}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &201894679
 GameObject:
   m_ObjectHideFlags: 0
@@ -2320,6 +2559,7 @@ GameObject:
   - component: {fileID: 201894680}
   - component: {fileID: 201894682}
   - component: {fileID: 201894681}
+  - component: {fileID: 201894683}
   m_Layer: 9
   m_Name: Wall (37)
   m_TagString: Wall
@@ -2448,6 +2688,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &201894683
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 201894679}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &202428299
 GameObject:
   m_ObjectHideFlags: 0
@@ -2459,6 +2715,7 @@ GameObject:
   - component: {fileID: 202428300}
   - component: {fileID: 202428302}
   - component: {fileID: 202428301}
+  - component: {fileID: 202428303}
   m_Layer: 9
   m_Name: Wall (41)
   m_TagString: Wall
@@ -2587,6 +2844,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &202428303
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 202428299}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &205659099
 GameObject:
   m_ObjectHideFlags: 0
@@ -2598,6 +2871,7 @@ GameObject:
   - component: {fileID: 205659100}
   - component: {fileID: 205659102}
   - component: {fileID: 205659101}
+  - component: {fileID: 205659103}
   m_Layer: 9
   m_Name: Wall (86)
   m_TagString: Wall
@@ -2726,6 +3000,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &205659103
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 205659099}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &216139428
 GameObject:
   m_ObjectHideFlags: 0
@@ -2920,6 +3210,7 @@ GameObject:
   - component: {fileID: 222748087}
   - component: {fileID: 222748089}
   - component: {fileID: 222748088}
+  - component: {fileID: 222748090}
   m_Layer: 9
   m_Name: Wall (75)
   m_TagString: Wall
@@ -3048,6 +3339,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &222748090
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 222748086}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &224032025
 GameObject:
   m_ObjectHideFlags: 0
@@ -3059,6 +3366,7 @@ GameObject:
   - component: {fileID: 224032026}
   - component: {fileID: 224032028}
   - component: {fileID: 224032027}
+  - component: {fileID: 224032029}
   m_Layer: 9
   m_Name: Wall (70)
   m_TagString: Wall
@@ -3187,6 +3495,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &224032029
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 224032025}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &231768899
 GameObject:
   m_ObjectHideFlags: 0
@@ -3198,6 +3522,7 @@ GameObject:
   - component: {fileID: 231768900}
   - component: {fileID: 231768902}
   - component: {fileID: 231768901}
+  - component: {fileID: 231768903}
   m_Layer: 9
   m_Name: Wall (109)
   m_TagString: Wall
@@ -3326,6 +3651,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &231768903
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 231768899}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &235578282
 GameObject:
   m_ObjectHideFlags: 0
@@ -3520,6 +3861,7 @@ GameObject:
   - component: {fileID: 252343390}
   - component: {fileID: 252343389}
   - component: {fileID: 252343388}
+  - component: {fileID: 252343391}
   m_Layer: 9
   m_Name: Wall (48)
   m_TagString: Wall
@@ -3648,6 +3990,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 503992380}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!208 &252343391
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 252343387}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &254174163
 GameObject:
   m_ObjectHideFlags: 0
@@ -3842,6 +4200,7 @@ GameObject:
   - component: {fileID: 392283628}
   - component: {fileID: 392283630}
   - component: {fileID: 392283629}
+  - component: {fileID: 392283631}
   m_Layer: 9
   m_Name: Wall (108)
   m_TagString: Wall
@@ -3970,6 +4329,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &392283631
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 392283627}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &424052192
 GameObject:
   m_ObjectHideFlags: 0
@@ -3981,6 +4356,7 @@ GameObject:
   - component: {fileID: 424052195}
   - component: {fileID: 424052194}
   - component: {fileID: 424052193}
+  - component: {fileID: 424052196}
   m_Layer: 9
   m_Name: Wall
   m_TagString: Wall
@@ -4109,6 +4485,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 503992380}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!208 &424052196
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 424052192}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &427407927
 GameObject:
   m_ObjectHideFlags: 0
@@ -4120,6 +4512,7 @@ GameObject:
   - component: {fileID: 427407928}
   - component: {fileID: 427407930}
   - component: {fileID: 427407929}
+  - component: {fileID: 427407931}
   m_Layer: 9
   m_Name: Wall (50)
   m_TagString: Wall
@@ -4248,6 +4641,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &427407931
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 427407927}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &428674899
 GameObject:
   m_ObjectHideFlags: 0
@@ -4259,6 +4668,7 @@ GameObject:
   - component: {fileID: 428674900}
   - component: {fileID: 428674902}
   - component: {fileID: 428674901}
+  - component: {fileID: 428674903}
   m_Layer: 9
   m_Name: Wall (97)
   m_TagString: Wall
@@ -4387,6 +4797,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &428674903
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 428674899}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &437796780
 GameObject:
   m_ObjectHideFlags: 0
@@ -4581,6 +5007,7 @@ GameObject:
   - component: {fileID: 464021459}
   - component: {fileID: 464021461}
   - component: {fileID: 464021460}
+  - component: {fileID: 464021462}
   m_Layer: 9
   m_Name: Wall (84)
   m_TagString: Wall
@@ -4709,6 +5136,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &464021462
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 464021458}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &484584993
 GameObject:
   m_ObjectHideFlags: 0
@@ -4720,6 +5163,7 @@ GameObject:
   - component: {fileID: 484584994}
   - component: {fileID: 484584996}
   - component: {fileID: 484584995}
+  - component: {fileID: 484584997}
   m_Layer: 9
   m_Name: Wall (74)
   m_TagString: Wall
@@ -4848,6 +5292,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &484584997
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 484584993}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &486728919
 GameObject:
   m_ObjectHideFlags: 0
@@ -5042,6 +5502,7 @@ GameObject:
   - component: {fileID: 497633923}
   - component: {fileID: 497633925}
   - component: {fileID: 497633924}
+  - component: {fileID: 497633926}
   m_Layer: 9
   m_Name: Wall (28)
   m_TagString: Wall
@@ -5170,6 +5631,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &497633926
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 497633922}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &503992379
 GameObject:
   m_ObjectHideFlags: 0
@@ -5242,8 +5719,6 @@ Transform:
   - {fileID: 1216262586}
   - {fileID: 202428300}
   - {fileID: 1483319590}
-  - {fileID: 1398539274}
-  - {fileID: 153150488}
   - {fileID: 1200000501}
   - {fileID: 1865572813}
   - {fileID: 2109111216}
@@ -5302,8 +5777,6 @@ Transform:
   - {fileID: 143144412}
   - {fileID: 1796763264}
   - {fileID: 1792474907}
-  - {fileID: 928930843}
-  - {fileID: 1437322262}
   - {fileID: 1180020713}
   - {fileID: 647815846}
   - {fileID: 878420923}
@@ -5323,158 +5796,6 @@ Transform:
   - {fileID: 1926437485}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &519420028
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 519420032}
-  - component: {fileID: 519420031}
-  - component: {fileID: 519420029}
-  - component: {fileID: 519420030}
-  - component: {fileID: 519420033}
-  m_Layer: 0
-  m_Name: Main Camera
-  m_TagString: MainCamera
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!81 &519420029
-AudioListener:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 519420028}
-  m_Enabled: 1
---- !u!114 &519420030
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 519420028}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a79441f348de89743a2939f4d699eac1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_RenderShadows: 1
-  m_RequiresDepthTextureOption: 2
-  m_RequiresOpaqueTextureOption: 2
-  m_CameraType: 0
-  m_Cameras: []
-  m_RendererIndex: -1
-  m_VolumeLayerMask:
-    serializedVersion: 2
-    m_Bits: 1
-  m_VolumeTrigger: {fileID: 0}
-  m_VolumeFrameworkUpdateModeOption: 2
-  m_RenderPostProcessing: 0
-  m_Antialiasing: 0
-  m_AntialiasingQuality: 2
-  m_StopNaN: 0
-  m_Dithering: 0
-  m_ClearDepth: 1
-  m_AllowXRRendering: 1
-  m_AllowHDROutput: 1
-  m_UseScreenCoordOverride: 0
-  m_ScreenSizeOverride: {x: 0, y: 0, z: 0, w: 0}
-  m_ScreenCoordScaleBias: {x: 0, y: 0, z: 0, w: 0}
-  m_RequiresDepthTexture: 0
-  m_RequiresColorTexture: 0
-  m_TaaSettings:
-    m_Quality: 3
-    m_FrameInfluence: 0.1
-    m_JitterScale: 1
-    m_MipBias: 0
-    m_VarianceClampScale: 0.9
-    m_ContrastAdaptiveSharpening: 0
-  m_Version: 2
---- !u!20 &519420031
-Camera:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 519420028}
-  m_Enabled: 1
-  serializedVersion: 2
-  m_ClearFlags: 2
-  m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
-  m_projectionMatrixMode: 1
-  m_GateFitMode: 2
-  m_FOVAxisMode: 0
-  m_Iso: 200
-  m_ShutterSpeed: 0.005
-  m_Aperture: 16
-  m_FocusDistance: 10
-  m_FocalLength: 50
-  m_BladeCount: 5
-  m_Curvature: {x: 2, y: 11}
-  m_BarrelClipping: 0.25
-  m_Anamorphism: 0
-  m_SensorSize: {x: 36, y: 24}
-  m_LensShift: {x: 0, y: 0}
-  m_NormalizedViewPortRect:
-    serializedVersion: 2
-    x: 0
-    y: 0
-    width: 1
-    height: 1
-  near clip plane: 0.3
-  far clip plane: 1000
-  field of view: 34
-  orthographic: 1
-  orthographic size: 15
-  m_Depth: -1
-  m_CullingMask:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_RenderingPath: -1
-  m_TargetTexture: {fileID: 0}
-  m_TargetDisplay: 0
-  m_TargetEye: 3
-  m_HDR: 1
-  m_AllowMSAA: 0
-  m_AllowDynamicResolution: 0
-  m_ForceIntoRT: 0
-  m_OcclusionCulling: 0
-  m_StereoConvergence: 10
-  m_StereoSeparation: 0.022
---- !u!4 &519420032
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 519420028}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -10}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &519420033
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 519420028}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: aed1201037a63b643b0c36f3b11c588d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CameraMovement
-  target: {fileID: 96134745}
-  move_speed: 5
 --- !u!1 &532585407
 GameObject:
   m_ObjectHideFlags: 0
@@ -5486,6 +5807,7 @@ GameObject:
   - component: {fileID: 532585408}
   - component: {fileID: 532585410}
   - component: {fileID: 532585409}
+  - component: {fileID: 532585411}
   m_Layer: 9
   m_Name: Wall (57)
   m_TagString: Wall
@@ -5614,6 +5936,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &532585411
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 532585407}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &535902864
 GameObject:
   m_ObjectHideFlags: 0
@@ -5625,6 +5963,7 @@ GameObject:
   - component: {fileID: 535902865}
   - component: {fileID: 535902867}
   - component: {fileID: 535902866}
+  - component: {fileID: 535902868}
   m_Layer: 9
   m_Name: Wall (96)
   m_TagString: Wall
@@ -5753,6 +6092,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &535902868
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 535902864}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &542149497
 GameObject:
   m_ObjectHideFlags: 0
@@ -5764,6 +6119,7 @@ GameObject:
   - component: {fileID: 542149498}
   - component: {fileID: 542149500}
   - component: {fileID: 542149499}
+  - component: {fileID: 542149501}
   m_Layer: 9
   m_Name: Wall (78)
   m_TagString: Wall
@@ -5892,6 +6248,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &542149501
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 542149497}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &566418570
 GameObject:
   m_ObjectHideFlags: 0
@@ -5903,6 +6275,7 @@ GameObject:
   - component: {fileID: 566418571}
   - component: {fileID: 566418573}
   - component: {fileID: 566418572}
+  - component: {fileID: 566418574}
   m_Layer: 9
   m_Name: Wall (48)
   m_TagString: Wall
@@ -6031,6 +6404,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &566418574
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 566418570}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &575435023
 GameObject:
   m_ObjectHideFlags: 0
@@ -6042,6 +6431,7 @@ GameObject:
   - component: {fileID: 575435024}
   - component: {fileID: 575435026}
   - component: {fileID: 575435025}
+  - component: {fileID: 575435027}
   m_Layer: 9
   m_Name: Wall (99)
   m_TagString: Wall
@@ -6170,6 +6560,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &575435027
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 575435023}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &596074155
 GameObject:
   m_ObjectHideFlags: 0
@@ -6181,6 +6587,7 @@ GameObject:
   - component: {fileID: 596074156}
   - component: {fileID: 596074158}
   - component: {fileID: 596074157}
+  - component: {fileID: 596074159}
   m_Layer: 9
   m_Name: Wall (66)
   m_TagString: Wall
@@ -6309,6 +6716,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &596074159
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 596074155}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &607593585
 GameObject:
   m_ObjectHideFlags: 0
@@ -6320,6 +6743,7 @@ GameObject:
   - component: {fileID: 607593586}
   - component: {fileID: 607593588}
   - component: {fileID: 607593587}
+  - component: {fileID: 607593589}
   m_Layer: 9
   m_Name: Wall (51)
   m_TagString: Wall
@@ -6448,6 +6872,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &607593589
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 607593585}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &610428061
 GameObject:
   m_ObjectHideFlags: 0
@@ -6459,6 +6899,7 @@ GameObject:
   - component: {fileID: 610428062}
   - component: {fileID: 610428064}
   - component: {fileID: 610428063}
+  - component: {fileID: 610428065}
   m_Layer: 9
   m_Name: Wall (60)
   m_TagString: Wall
@@ -6587,6 +7028,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &610428065
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 610428061}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &619394800
 GameObject:
   m_ObjectHideFlags: 0
@@ -6702,6 +7159,7 @@ GameObject:
   - component: {fileID: 631392621}
   - component: {fileID: 631392623}
   - component: {fileID: 631392622}
+  - component: {fileID: 631392624}
   m_Layer: 9
   m_Name: Wall (12)
   m_TagString: Wall
@@ -6830,6 +7288,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &631392624
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 631392620}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &632123016
 GameObject:
   m_ObjectHideFlags: 0
@@ -7103,6 +7577,7 @@ GameObject:
   - component: {fileID: 647815846}
   - component: {fileID: 647815848}
   - component: {fileID: 647815847}
+  - component: {fileID: 647815849}
   m_Layer: 9
   m_Name: Wall (9)
   m_TagString: Wall
@@ -7231,6 +7706,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &647815849
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 647815845}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &661712305
 GameObject:
   m_ObjectHideFlags: 0
@@ -7242,6 +7733,7 @@ GameObject:
   - component: {fileID: 661712308}
   - component: {fileID: 661712307}
   - component: {fileID: 661712306}
+  - component: {fileID: 661712309}
   m_Layer: 9
   m_Name: Wall (38)
   m_TagString: Wall
@@ -7370,6 +7862,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 503992380}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!208 &661712309
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 661712305}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &689997628
 GameObject:
   m_ObjectHideFlags: 0
@@ -7381,6 +7889,7 @@ GameObject:
   - component: {fileID: 689997629}
   - component: {fileID: 689997631}
   - component: {fileID: 689997630}
+  - component: {fileID: 689997632}
   m_Layer: 9
   m_Name: Wall (64)
   m_TagString: Wall
@@ -7509,6 +8018,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &689997632
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 689997628}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &694784161
 GameObject:
   m_ObjectHideFlags: 0
@@ -7520,6 +8045,7 @@ GameObject:
   - component: {fileID: 694784162}
   - component: {fileID: 694784164}
   - component: {fileID: 694784163}
+  - component: {fileID: 694784165}
   m_Layer: 9
   m_Name: Wall (76)
   m_TagString: Wall
@@ -7648,6 +8174,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &694784165
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 694784161}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &700045437
 GameObject:
   m_ObjectHideFlags: 0
@@ -7659,6 +8201,7 @@ GameObject:
   - component: {fileID: 700045438}
   - component: {fileID: 700045440}
   - component: {fileID: 700045439}
+  - component: {fileID: 700045441}
   m_Layer: 9
   m_Name: Wall (36)
   m_TagString: Wall
@@ -7787,6 +8330,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &700045441
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 700045437}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &730186947
 GameObject:
   m_ObjectHideFlags: 0
@@ -7981,6 +8540,7 @@ GameObject:
   - component: {fileID: 755233521}
   - component: {fileID: 755233520}
   - component: {fileID: 755233519}
+  - component: {fileID: 755233522}
   m_Layer: 9
   m_Name: Wall (47)
   m_TagString: Wall
@@ -8109,6 +8669,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 503992380}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!208 &755233522
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 755233518}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &772738946
 GameObject:
   m_ObjectHideFlags: 0
@@ -8120,6 +8696,7 @@ GameObject:
   - component: {fileID: 772738947}
   - component: {fileID: 772738949}
   - component: {fileID: 772738948}
+  - component: {fileID: 772738950}
   m_Layer: 9
   m_Name: Wall (101)
   m_TagString: Wall
@@ -8248,6 +8825,27 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &772738950
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 772738946}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
+--- !u!4 &775951944 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+  m_PrefabInstance: {fileID: 126789039196705487}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &782247060
 GameObject:
   m_ObjectHideFlags: 0
@@ -8259,7 +8857,7 @@ GameObject:
   - component: {fileID: 782247062}
   - component: {fileID: 782247061}
   m_Layer: 0
-  m_Name: NavMesh Surface
+  m_Name: NavMeshSurface
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8506,6 +9104,7 @@ GameObject:
   - component: {fileID: 785504952}
   - component: {fileID: 785504954}
   - component: {fileID: 785504953}
+  - component: {fileID: 785504955}
   m_Layer: 9
   m_Name: Wall (38)
   m_TagString: Wall
@@ -8634,6 +9233,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &785504955
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 785504951}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &787153158
 GameObject:
   m_ObjectHideFlags: 0
@@ -8645,6 +9260,7 @@ GameObject:
   - component: {fileID: 787153159}
   - component: {fileID: 787153161}
   - component: {fileID: 787153160}
+  - component: {fileID: 787153162}
   m_Layer: 9
   m_Name: Wall (18)
   m_TagString: Wall
@@ -8773,67 +9389,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
---- !u!1001 &804275540
-PrefabInstance:
+--- !u!208 &787153162
+NavMeshObstacle:
   m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: -3351827830316459324, guid: d813387f952db7e418adbec9330f2036, type: 3}
-      propertyPath: m_IsTrigger
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 797349106896698906, guid: d813387f952db7e418adbec9330f2036, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -2.5100768
-      objectReference: {fileID: 0}
-    - target: {fileID: 797349106896698906, guid: d813387f952db7e418adbec9330f2036, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 10.242023
-      objectReference: {fileID: 0}
-    - target: {fileID: 797349106896698906, guid: d813387f952db7e418adbec9330f2036, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 797349106896698906, guid: d813387f952db7e418adbec9330f2036, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 797349106896698906, guid: d813387f952db7e418adbec9330f2036, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 797349106896698906, guid: d813387f952db7e418adbec9330f2036, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 797349106896698906, guid: d813387f952db7e418adbec9330f2036, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 797349106896698906, guid: d813387f952db7e418adbec9330f2036, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 797349106896698906, guid: d813387f952db7e418adbec9330f2036, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 797349106896698906, guid: d813387f952db7e418adbec9330f2036, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3457664664667617253, guid: d813387f952db7e418adbec9330f2036, type: 3}
-      propertyPath: m_Name
-      value: EnemyA
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: d813387f952db7e418adbec9330f2036, type: 3}
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 787153158}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &858736974
 GameObject:
   m_ObjectHideFlags: 0
@@ -8845,6 +9416,7 @@ GameObject:
   - component: {fileID: 858736975}
   - component: {fileID: 858736977}
   - component: {fileID: 858736976}
+  - component: {fileID: 858736978}
   m_Layer: 9
   m_Name: Wall (23)
   m_TagString: Wall
@@ -8973,6 +9545,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &858736978
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 858736974}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &866216780
 GameObject:
   m_ObjectHideFlags: 0
@@ -8984,6 +9572,7 @@ GameObject:
   - component: {fileID: 866216781}
   - component: {fileID: 866216783}
   - component: {fileID: 866216782}
+  - component: {fileID: 866216784}
   m_Layer: 9
   m_Name: Wall (85)
   m_TagString: Wall
@@ -9112,6 +9701,92 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &866216784
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 866216780}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
+--- !u!1001 &871528446
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1903542186}
+    m_Modifications:
+    - target: {fileID: 1678731642309838981, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_Name
+      value: Spawner (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -33.91
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 56.63
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7959310963081627725, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: minimumInterval
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7959310963081627725, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: startingInterval
+      value: 30
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+--- !u!4 &871528447 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+  m_PrefabInstance: {fileID: 871528446}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &878420920
 GameObject:
   m_ObjectHideFlags: 0
@@ -9123,6 +9798,7 @@ GameObject:
   - component: {fileID: 878420923}
   - component: {fileID: 878420922}
   - component: {fileID: 878420921}
+  - component: {fileID: 878420924}
   m_Layer: 9
   m_Name: Wall (37)
   m_TagString: Wall
@@ -9251,6 +9927,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 503992380}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!208 &878420924
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 878420920}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &878919731
 GameObject:
   m_ObjectHideFlags: 0
@@ -9262,6 +9954,7 @@ GameObject:
   - component: {fileID: 878919732}
   - component: {fileID: 878919734}
   - component: {fileID: 878919733}
+  - component: {fileID: 878919735}
   m_Layer: 9
   m_Name: Wall (30)
   m_TagString: Wall
@@ -9390,94 +10083,27 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
---- !u!1 &886456655
-GameObject:
+--- !u!208 &878919735
+NavMeshObstacle:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 886456656}
-  - component: {fileID: 886456658}
-  - component: {fileID: 886456657}
-  - component: {fileID: 886456659}
-  m_Layer: 5
-  m_Name: PhaseBar
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &886456656
+  m_GameObject: {fileID: 878919731}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
+--- !u!224 &886456656 stripped
 RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
+  m_CorrespondingSourceObject: {fileID: 6208196517944364873, guid: 88b54384c9b47faea83e3f4b4438333e, type: 3}
+  m_PrefabInstance: {fileID: 1661377848561504776}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 886456655}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1801002259}
-  m_Father: {fileID: 1939737709}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 1}
-  m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: 0, y: -35}
-  m_SizeDelta: {x: 400, y: 15}
-  m_Pivot: {x: 0.5, y: 1}
---- !u!114 &886456657
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 886456655}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1344c3c82d62a2a41a3576d8abb8e3ea, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.RawImage
-  m_Material: {fileID: 0}
-  m_Color: {r: 0.41082245, g: 0.41082245, b: 0.41082245, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Texture: {fileID: 0}
-  m_UVRect:
-    serializedVersion: 2
-    x: 0
-    y: 0
-    width: 1
-    height: 1
---- !u!222 &886456658
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 886456655}
-  m_CullTransparentMesh: 1
---- !u!114 &886456659
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 886456655}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a76eebdaa12a0144cb17a631a3514509, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PhaseBar
-  marker: {fileID: 1801002259}
 --- !u!1 &892650993
 GameObject:
   m_ObjectHideFlags: 0
@@ -9489,6 +10115,7 @@ GameObject:
   - component: {fileID: 892650994}
   - component: {fileID: 892650996}
   - component: {fileID: 892650995}
+  - component: {fileID: 892650997}
   m_Layer: 9
   m_Name: Wall (88)
   m_TagString: Wall
@@ -9617,6 +10244,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &892650997
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 892650993}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &894965546
 GameObject:
   m_ObjectHideFlags: 0
@@ -9628,6 +10271,7 @@ GameObject:
   - component: {fileID: 894965547}
   - component: {fileID: 894965549}
   - component: {fileID: 894965548}
+  - component: {fileID: 894965550}
   m_Layer: 9
   m_Name: Wall (104)
   m_TagString: Wall
@@ -9756,6 +10400,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &894965550
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 894965546}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &909075876
 GameObject:
   m_ObjectHideFlags: 0
@@ -9767,6 +10427,7 @@ GameObject:
   - component: {fileID: 909075879}
   - component: {fileID: 909075878}
   - component: {fileID: 909075877}
+  - component: {fileID: 909075880}
   m_Layer: 9
   m_Name: Wall (41)
   m_TagString: Wall
@@ -9895,6 +10556,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 503992380}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!208 &909075880
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 909075876}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &928930842
 GameObject:
   m_ObjectHideFlags: 0
@@ -9906,8 +10583,8 @@ GameObject:
   - component: {fileID: 928930843}
   - component: {fileID: 928930845}
   - component: {fileID: 928930844}
-  m_Layer: 9
-  m_Name: Wall (14)
+  m_Layer: 11
+  m_Name: Enemy Wall 2
   m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9922,11 +10599,11 @@ Transform:
   m_GameObject: {fileID: 928930842}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -40.483, y: 14.870003, z: 0}
+  m_LocalPosition: {x: -8.656759, y: -39.201294, z: 0}
   m_LocalScale: {x: 3.429261, y: 1.2790883, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 503992380}
+  m_Father: {fileID: 89166054}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!61 &928930844
 BoxCollider2D:
@@ -10045,6 +10722,7 @@ GameObject:
   - component: {fileID: 938998525}
   - component: {fileID: 938998527}
   - component: {fileID: 938998526}
+  - component: {fileID: 938998528}
   m_Layer: 9
   m_Name: Wall (17)
   m_TagString: Wall
@@ -10173,6 +10851,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &938998528
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 938998524}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &945141424
 GameObject:
   m_ObjectHideFlags: 0
@@ -10184,6 +10878,7 @@ GameObject:
   - component: {fileID: 945141425}
   - component: {fileID: 945141427}
   - component: {fileID: 945141426}
+  - component: {fileID: 945141428}
   m_Layer: 9
   m_Name: Wall (105)
   m_TagString: Wall
@@ -10312,6 +11007,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &945141428
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 945141424}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &946856242
 GameObject:
   m_ObjectHideFlags: 0
@@ -10323,6 +11034,7 @@ GameObject:
   - component: {fileID: 946856243}
   - component: {fileID: 946856245}
   - component: {fileID: 946856244}
+  - component: {fileID: 946856246}
   m_Layer: 9
   m_Name: Wall (24)
   m_TagString: Wall
@@ -10451,6 +11163,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &946856246
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 946856242}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &953418703
 GameObject:
   m_ObjectHideFlags: 0
@@ -10462,6 +11190,7 @@ GameObject:
   - component: {fileID: 953418704}
   - component: {fileID: 953418706}
   - component: {fileID: 953418705}
+  - component: {fileID: 953418707}
   m_Layer: 9
   m_Name: Wall (56)
   m_TagString: Wall
@@ -10590,6 +11319,92 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &953418707
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 953418703}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
+--- !u!1001 &963725558
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1903542186}
+    m_Modifications:
+    - target: {fileID: 1678731642309838981, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_Name
+      value: Spawner (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -33.03
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 8.54
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7959310963081627725, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: minimumInterval
+      value: 0.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 7959310963081627725, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: startingInterval
+      value: 15
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+--- !u!4 &963725559 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+  m_PrefabInstance: {fileID: 963725558}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &964344108
 GameObject:
   m_ObjectHideFlags: 0
@@ -10601,6 +11416,7 @@ GameObject:
   - component: {fileID: 964344109}
   - component: {fileID: 964344111}
   - component: {fileID: 964344110}
+  - component: {fileID: 964344112}
   m_Layer: 9
   m_Name: Wall (21)
   m_TagString: Wall
@@ -10729,6 +11545,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &964344112
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 964344108}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1004829807
 GameObject:
   m_ObjectHideFlags: 0
@@ -10740,6 +11572,7 @@ GameObject:
   - component: {fileID: 1004829808}
   - component: {fileID: 1004829810}
   - component: {fileID: 1004829809}
+  - component: {fileID: 1004829811}
   m_Layer: 9
   m_Name: Wall (39)
   m_TagString: Wall
@@ -10868,6 +11701,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1004829811
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1004829807}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1005866111
 GameObject:
   m_ObjectHideFlags: 0
@@ -10879,6 +11728,7 @@ GameObject:
   - component: {fileID: 1005866112}
   - component: {fileID: 1005866114}
   - component: {fileID: 1005866113}
+  - component: {fileID: 1005866115}
   m_Layer: 9
   m_Name: Wall (13)
   m_TagString: Wall
@@ -11007,6 +11857,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1005866115
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1005866111}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1006296699
 GameObject:
   m_ObjectHideFlags: 0
@@ -11018,6 +11884,7 @@ GameObject:
   - component: {fileID: 1006296700}
   - component: {fileID: 1006296702}
   - component: {fileID: 1006296701}
+  - component: {fileID: 1006296703}
   m_Layer: 9
   m_Name: Wall (102)
   m_TagString: Wall
@@ -11146,6 +12013,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1006296703
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1006296699}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1015944114
 GameObject:
   m_ObjectHideFlags: 0
@@ -11157,6 +12040,7 @@ GameObject:
   - component: {fileID: 1015944115}
   - component: {fileID: 1015944117}
   - component: {fileID: 1015944116}
+  - component: {fileID: 1015944118}
   m_Layer: 9
   m_Name: Wall (1)
   m_TagString: Wall
@@ -11285,6 +12169,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1015944118
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1015944114}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1019965551
 GameObject:
   m_ObjectHideFlags: 0
@@ -11296,6 +12196,7 @@ GameObject:
   - component: {fileID: 1019965552}
   - component: {fileID: 1019965554}
   - component: {fileID: 1019965553}
+  - component: {fileID: 1019965555}
   m_Layer: 9
   m_Name: Wall (47)
   m_TagString: Wall
@@ -11424,6 +12325,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1019965555
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1019965551}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1023289206
 GameObject:
   m_ObjectHideFlags: 0
@@ -11435,6 +12352,7 @@ GameObject:
   - component: {fileID: 1023289207}
   - component: {fileID: 1023289209}
   - component: {fileID: 1023289208}
+  - component: {fileID: 1023289210}
   m_Layer: 9
   m_Name: Wall (6)
   m_TagString: Wall
@@ -11563,6 +12481,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1023289210
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1023289206}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1031938908
 GameObject:
   m_ObjectHideFlags: 0
@@ -11574,6 +12508,7 @@ GameObject:
   - component: {fileID: 1031938909}
   - component: {fileID: 1031938911}
   - component: {fileID: 1031938910}
+  - component: {fileID: 1031938912}
   m_Layer: 9
   m_Name: Wall (92)
   m_TagString: Wall
@@ -11702,6 +12637,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1031938912
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1031938908}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1060786944
 GameObject:
   m_ObjectHideFlags: 0
@@ -11713,6 +12664,7 @@ GameObject:
   - component: {fileID: 1060786947}
   - component: {fileID: 1060786946}
   - component: {fileID: 1060786945}
+  - component: {fileID: 1060786948}
   m_Layer: 9
   m_Name: Wall (45)
   m_TagString: Wall
@@ -11841,6 +12793,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 503992380}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!208 &1060786948
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1060786944}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1081094730
 GameObject:
   m_ObjectHideFlags: 0
@@ -11852,6 +12820,7 @@ GameObject:
   - component: {fileID: 1081094731}
   - component: {fileID: 1081094733}
   - component: {fileID: 1081094732}
+  - component: {fileID: 1081094734}
   m_Layer: 9
   m_Name: Wall (63)
   m_TagString: Wall
@@ -11980,6 +12949,84 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1081094734
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1081094730}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
+--- !u!1001 &1127965706
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1903542186}
+    m_Modifications:
+    - target: {fileID: 1678731642309838981, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_Name
+      value: Spawner (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 22.87
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 55.23
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+--- !u!4 &1127965707 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+  m_PrefabInstance: {fileID: 1127965706}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1132659808
 GameObject:
   m_ObjectHideFlags: 0
@@ -11991,6 +13038,7 @@ GameObject:
   - component: {fileID: 1132659809}
   - component: {fileID: 1132659811}
   - component: {fileID: 1132659810}
+  - component: {fileID: 1132659812}
   m_Layer: 9
   m_Name: Wall (82)
   m_TagString: Wall
@@ -12119,6 +13167,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1132659812
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1132659808}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1147022208
 GameObject:
   m_ObjectHideFlags: 0
@@ -12130,6 +13194,7 @@ GameObject:
   - component: {fileID: 1147022209}
   - component: {fileID: 1147022211}
   - component: {fileID: 1147022210}
+  - component: {fileID: 1147022212}
   m_Layer: 9
   m_Name: Wall (107)
   m_TagString: Wall
@@ -12258,6 +13323,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1147022212
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1147022208}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1150819380
 GameObject:
   m_ObjectHideFlags: 0
@@ -12452,6 +13533,7 @@ GameObject:
   - component: {fileID: 1157540446}
   - component: {fileID: 1157540448}
   - component: {fileID: 1157540447}
+  - component: {fileID: 1157540449}
   m_Layer: 9
   m_Name: Wall (26)
   m_TagString: Wall
@@ -12580,6 +13662,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1157540449
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1157540445}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1180020712
 GameObject:
   m_ObjectHideFlags: 0
@@ -12591,6 +13689,7 @@ GameObject:
   - component: {fileID: 1180020713}
   - component: {fileID: 1180020715}
   - component: {fileID: 1180020714}
+  - component: {fileID: 1180020716}
   m_Layer: 9
   m_Name: Wall (11)
   m_TagString: Wall
@@ -12719,6 +13818,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1180020716
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1180020712}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1198108014
 GameObject:
   m_ObjectHideFlags: 0
@@ -12730,6 +13845,7 @@ GameObject:
   - component: {fileID: 1198108017}
   - component: {fileID: 1198108016}
   - component: {fileID: 1198108015}
+  - component: {fileID: 1198108018}
   m_Layer: 9
   m_Name: Wall (46)
   m_TagString: Wall
@@ -12858,6 +13974,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 503992380}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!208 &1198108018
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1198108014}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1200000500
 GameObject:
   m_ObjectHideFlags: 0
@@ -12869,6 +14001,7 @@ GameObject:
   - component: {fileID: 1200000501}
   - component: {fileID: 1200000503}
   - component: {fileID: 1200000502}
+  - component: {fileID: 1200000504}
   m_Layer: 9
   m_Name: Wall (43)
   m_TagString: Wall
@@ -12997,6 +14130,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1200000504
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1200000500}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1216262585
 GameObject:
   m_ObjectHideFlags: 0
@@ -13008,6 +14157,7 @@ GameObject:
   - component: {fileID: 1216262586}
   - component: {fileID: 1216262588}
   - component: {fileID: 1216262587}
+  - component: {fileID: 1216262589}
   m_Layer: 9
   m_Name: Wall (40)
   m_TagString: Wall
@@ -13136,6 +14286,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1216262589
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1216262585}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1276817547
 GameObject:
   m_ObjectHideFlags: 0
@@ -13147,6 +14313,7 @@ GameObject:
   - component: {fileID: 1276817548}
   - component: {fileID: 1276817550}
   - component: {fileID: 1276817549}
+  - component: {fileID: 1276817551}
   m_Layer: 9
   m_Name: Wall (94)
   m_TagString: Wall
@@ -13275,6 +14442,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1276817551
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1276817547}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1289128225
 GameObject:
   m_ObjectHideFlags: 0
@@ -13286,6 +14469,7 @@ GameObject:
   - component: {fileID: 1289128226}
   - component: {fileID: 1289128228}
   - component: {fileID: 1289128227}
+  - component: {fileID: 1289128229}
   m_Layer: 9
   m_Name: Wall (27)
   m_TagString: Wall
@@ -13414,6 +14598,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1289128229
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1289128225}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1309010491
 GameObject:
   m_ObjectHideFlags: 0
@@ -13608,6 +14808,7 @@ GameObject:
   - component: {fileID: 1315788909}
   - component: {fileID: 1315788911}
   - component: {fileID: 1315788910}
+  - component: {fileID: 1315788912}
   m_Layer: 9
   m_Name: Wall (35)
   m_TagString: Wall
@@ -13736,6 +14937,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1315788912
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1315788908}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1323538655
 GameObject:
   m_ObjectHideFlags: 0
@@ -13930,6 +15147,7 @@ GameObject:
   - component: {fileID: 1336441404}
   - component: {fileID: 1336441406}
   - component: {fileID: 1336441405}
+  - component: {fileID: 1336441407}
   m_Layer: 9
   m_Name: Wall (98)
   m_TagString: Wall
@@ -14058,6 +15276,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1336441407
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1336441403}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1341088486
 GameObject:
   m_ObjectHideFlags: 0
@@ -14069,6 +15303,7 @@ GameObject:
   - component: {fileID: 1341088487}
   - component: {fileID: 1341088489}
   - component: {fileID: 1341088488}
+  - component: {fileID: 1341088490}
   m_Layer: 9
   m_Name: Wall (22)
   m_TagString: Wall
@@ -14197,6 +15432,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1341088490
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1341088486}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1365793301
 GameObject:
   m_ObjectHideFlags: 0
@@ -14208,6 +15459,7 @@ GameObject:
   - component: {fileID: 1365793304}
   - component: {fileID: 1365793303}
   - component: {fileID: 1365793302}
+  - component: {fileID: 1365793305}
   m_Layer: 9
   m_Name: Wall (43)
   m_TagString: Wall
@@ -14336,6 +15588,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 503992380}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!208 &1365793305
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1365793301}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1384195135
 GameObject:
   m_ObjectHideFlags: 0
@@ -14347,6 +15615,7 @@ GameObject:
   - component: {fileID: 1384195136}
   - component: {fileID: 1384195138}
   - component: {fileID: 1384195137}
+  - component: {fileID: 1384195139}
   m_Layer: 9
   m_Name: Wall (89)
   m_TagString: Wall
@@ -14475,6 +15744,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1384195139
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1384195135}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1396951882
 GameObject:
   m_ObjectHideFlags: 0
@@ -14486,6 +15771,7 @@ GameObject:
   - component: {fileID: 1396951883}
   - component: {fileID: 1396951885}
   - component: {fileID: 1396951884}
+  - component: {fileID: 1396951886}
   m_Layer: 9
   m_Name: Wall (72)
   m_TagString: Wall
@@ -14614,6 +15900,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1396951886
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1396951882}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1398539273
 GameObject:
   m_ObjectHideFlags: 0
@@ -14625,8 +15927,8 @@ GameObject:
   - component: {fileID: 1398539274}
   - component: {fileID: 1398539276}
   - component: {fileID: 1398539275}
-  m_Layer: 9
-  m_Name: Wall (59)
+  m_Layer: 11
+  m_Name: Enemy Wall 3
   m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -14641,11 +15943,11 @@ Transform:
   m_GameObject: {fileID: 1398539273}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -14.96, y: 58.05, z: 0}
+  m_LocalPosition: {x: 16.866241, y: 3.9786987, z: 0}
   m_LocalScale: {x: 0.9669999, y: 3.4365265, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 503992380}
+  m_Father: {fileID: 89166054}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!61 &1398539275
 BoxCollider2D:
@@ -14764,6 +16066,7 @@ GameObject:
   - component: {fileID: 1398980624}
   - component: {fileID: 1398980626}
   - component: {fileID: 1398980625}
+  - component: {fileID: 1398980627}
   m_Layer: 9
   m_Name: Wall (2)
   m_TagString: Wall
@@ -14892,6 +16195,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1398980627
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1398980623}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1437322261
 GameObject:
   m_ObjectHideFlags: 0
@@ -14903,8 +16222,8 @@ GameObject:
   - component: {fileID: 1437322262}
   - component: {fileID: 1437322264}
   - component: {fileID: 1437322263}
-  m_Layer: 9
-  m_Name: Wall (25)
+  m_Layer: 11
+  m_Name: Enemy Wall
   m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -14919,11 +16238,11 @@ Transform:
   m_GameObject: {fileID: 1437322261}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.1252, y: -3.06, z: 0}
+  m_LocalPosition: {x: 31.95144, y: -57.131298, z: 0}
   m_LocalScale: {x: 8.039024, y: 1.2790883, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 503992380}
+  m_Father: {fileID: 89166054}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!61 &1437322263
 BoxCollider2D:
@@ -15042,6 +16361,7 @@ GameObject:
   - component: {fileID: 1460835675}
   - component: {fileID: 1460835677}
   - component: {fileID: 1460835676}
+  - component: {fileID: 1460835678}
   m_Layer: 9
   m_Name: Wall (65)
   m_TagString: Wall
@@ -15170,94 +16490,27 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
---- !u!1 &1462975953
-GameObject:
+--- !u!208 &1460835678
+NavMeshObstacle:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1462975954}
-  - component: {fileID: 1462975956}
-  - component: {fileID: 1462975955}
-  - component: {fileID: 1462975957}
-  m_Layer: 5
-  m_Name: SyncopationClock
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &1462975954
+  m_GameObject: {fileID: 1460835674}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
+--- !u!224 &1462975954 stripped
 RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
+  m_CorrespondingSourceObject: {fileID: 8660216443921807390, guid: 9165ce9626b90e018909f77b8b692797, type: 3}
+  m_PrefabInstance: {fileID: 2088071446025568754}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1462975953}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1939737709}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 1, y: 1}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -35, y: -35}
-  m_SizeDelta: {x: 48, y: 48}
-  m_Pivot: {x: 1, y: 1}
---- !u!114 &1462975955
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1462975953}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1344c3c82d62a2a41a3576d8abb8e3ea, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.RawImage
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Texture: {fileID: 2800000, guid: 21ad44e14b61b5a7b8fed4b6d9e638c7, type: 3}
-  m_UVRect:
-    serializedVersion: 2
-    x: 0
-    y: 0
-    width: 1
-    height: 1
---- !u!222 &1462975956
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1462975953}
-  m_CullTransparentMesh: 1
---- !u!114 &1462975957
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1462975953}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 10895fc674a2f46958ae8415e238557e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::BeatClockUI
-  inactiveColor: {r: 0.3, g: 0.3, b: 0.3, a: 0.5}
-  activeColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
 --- !u!1 &1481206771
 GameObject:
   m_ObjectHideFlags: 0
@@ -15344,7 +16597,7 @@ MonoBehaviour:
   metronome: 1
   metronome_sound: {fileID: 8300000, guid: 75d3b551e7affea48a940cde1afea518, type: 3}
   phase_length: 2
-  music: {fileID: 0}
+  fullTimeSeconds: 180
 --- !u!82 &1481346354
 AudioSource:
   m_ObjectHideFlags: 0
@@ -15453,6 +16706,7 @@ GameObject:
   - component: {fileID: 1483319590}
   - component: {fileID: 1483319592}
   - component: {fileID: 1483319591}
+  - component: {fileID: 1483319593}
   m_Layer: 9
   m_Name: Wall (42)
   m_TagString: Wall
@@ -15581,6 +16835,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1483319593
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1483319589}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1510450816
 GameObject:
   m_ObjectHideFlags: 0
@@ -15592,6 +16862,7 @@ GameObject:
   - component: {fileID: 1510450817}
   - component: {fileID: 1510450819}
   - component: {fileID: 1510450818}
+  - component: {fileID: 1510450820}
   m_Layer: 9
   m_Name: Wall (31)
   m_TagString: Wall
@@ -15720,6 +16991,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1510450820
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1510450816}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1536928814
 GameObject:
   m_ObjectHideFlags: 0
@@ -15731,6 +17018,7 @@ GameObject:
   - component: {fileID: 1536928815}
   - component: {fileID: 1536928817}
   - component: {fileID: 1536928816}
+  - component: {fileID: 1536928818}
   m_Layer: 9
   m_Name: Wall (100)
   m_TagString: Wall
@@ -15859,6 +17147,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1536928818
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1536928814}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1541447563
 GameObject:
   m_ObjectHideFlags: 0
@@ -15870,6 +17174,7 @@ GameObject:
   - component: {fileID: 1541447566}
   - component: {fileID: 1541447565}
   - component: {fileID: 1541447564}
+  - component: {fileID: 1541447567}
   m_Layer: 9
   m_Name: Wall (42)
   m_TagString: Wall
@@ -15998,6 +17303,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 503992380}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!208 &1541447567
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1541447563}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1547065220
 GameObject:
   m_ObjectHideFlags: 0
@@ -16009,6 +17330,7 @@ GameObject:
   - component: {fileID: 1547065221}
   - component: {fileID: 1547065223}
   - component: {fileID: 1547065222}
+  - component: {fileID: 1547065224}
   m_Layer: 9
   m_Name: Wall (45)
   m_TagString: Wall
@@ -16137,6 +17459,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1547065224
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1547065220}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1584723048
 GameObject:
   m_ObjectHideFlags: 0
@@ -16148,6 +17486,7 @@ GameObject:
   - component: {fileID: 1584723049}
   - component: {fileID: 1584723051}
   - component: {fileID: 1584723050}
+  - component: {fileID: 1584723052}
   m_Layer: 9
   m_Name: Wall (95)
   m_TagString: Wall
@@ -16276,6 +17615,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1584723052
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1584723048}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1591571493
 GameObject:
   m_ObjectHideFlags: 0
@@ -16287,6 +17642,7 @@ GameObject:
   - component: {fileID: 1591571494}
   - component: {fileID: 1591571496}
   - component: {fileID: 1591571495}
+  - component: {fileID: 1591571497}
   m_Layer: 9
   m_Name: Wall (68)
   m_TagString: Wall
@@ -16415,6 +17771,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1591571497
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1591571493}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1594049288
 GameObject:
   m_ObjectHideFlags: 0
@@ -16426,6 +17798,7 @@ GameObject:
   - component: {fileID: 1594049289}
   - component: {fileID: 1594049291}
   - component: {fileID: 1594049290}
+  - component: {fileID: 1594049292}
   m_Layer: 9
   m_Name: Wall (80)
   m_TagString: Wall
@@ -16554,6 +17927,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1594049292
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1594049288}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1597573249
 GameObject:
   m_ObjectHideFlags: 0
@@ -16565,6 +17954,7 @@ GameObject:
   - component: {fileID: 1597573250}
   - component: {fileID: 1597573252}
   - component: {fileID: 1597573251}
+  - component: {fileID: 1597573253}
   m_Layer: 9
   m_Name: Wall (71)
   m_TagString: Wall
@@ -16693,6 +18083,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1597573253
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1597573249}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1601699839
 GameObject:
   m_ObjectHideFlags: 0
@@ -16704,6 +18110,7 @@ GameObject:
   - component: {fileID: 1601699840}
   - component: {fileID: 1601699842}
   - component: {fileID: 1601699841}
+  - component: {fileID: 1601699843}
   m_Layer: 9
   m_Name: Wall (69)
   m_TagString: Wall
@@ -16832,6 +18239,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1601699843
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1601699839}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1605248581
 GameObject:
   m_ObjectHideFlags: 0
@@ -16883,6 +18306,7 @@ GameObject:
   - component: {fileID: 1612835659}
   - component: {fileID: 1612835661}
   - component: {fileID: 1612835660}
+  - component: {fileID: 1612835662}
   m_Layer: 9
   m_Name: Wall (34)
   m_TagString: Wall
@@ -17011,6 +18435,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1612835662
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1612835658}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1621133165
 GameObject:
   m_ObjectHideFlags: 0
@@ -17022,6 +18462,7 @@ GameObject:
   - component: {fileID: 1621133166}
   - component: {fileID: 1621133168}
   - component: {fileID: 1621133167}
+  - component: {fileID: 1621133169}
   m_Layer: 9
   m_Name: Wall (29)
   m_TagString: Wall
@@ -17150,6 +18591,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1621133169
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1621133165}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1628250588
 GameObject:
   m_ObjectHideFlags: 0
@@ -17161,6 +18618,7 @@ GameObject:
   - component: {fileID: 1628250589}
   - component: {fileID: 1628250591}
   - component: {fileID: 1628250590}
+  - component: {fileID: 1628250592}
   m_Layer: 9
   m_Name: Wall (5)
   m_TagString: Wall
@@ -17289,6 +18747,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1628250592
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1628250588}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1665386762
 GameObject:
   m_ObjectHideFlags: 0
@@ -17300,6 +18774,7 @@ GameObject:
   - component: {fileID: 1665386763}
   - component: {fileID: 1665386765}
   - component: {fileID: 1665386764}
+  - component: {fileID: 1665386766}
   m_Layer: 9
   m_Name: Wall (32)
   m_TagString: Wall
@@ -17428,6 +18903,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1665386766
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1665386762}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1666072592
 GameObject:
   m_ObjectHideFlags: 0
@@ -17439,6 +18930,7 @@ GameObject:
   - component: {fileID: 1666072595}
   - component: {fileID: 1666072594}
   - component: {fileID: 1666072593}
+  - component: {fileID: 1666072596}
   m_Layer: 9
   m_Name: Wall (44)
   m_TagString: Wall
@@ -17567,6 +19059,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 503992380}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!208 &1666072596
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1666072592}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1672012064
 GameObject:
   m_ObjectHideFlags: 0
@@ -17761,6 +19269,7 @@ GameObject:
   - component: {fileID: 1703839609}
   - component: {fileID: 1703839611}
   - component: {fileID: 1703839610}
+  - component: {fileID: 1703839612}
   m_Layer: 9
   m_Name: Wall (77)
   m_TagString: Wall
@@ -17889,6 +19398,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1703839612
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1703839608}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1746327154
 GameObject:
   m_ObjectHideFlags: 0
@@ -17900,6 +19425,7 @@ GameObject:
   - component: {fileID: 1746327155}
   - component: {fileID: 1746327157}
   - component: {fileID: 1746327156}
+  - component: {fileID: 1746327158}
   m_Layer: 9
   m_Name: Wall (3)
   m_TagString: Wall
@@ -18028,6 +19554,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1746327158
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1746327154}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1756876227
 GameObject:
   m_ObjectHideFlags: 0
@@ -18039,6 +19581,7 @@ GameObject:
   - component: {fileID: 1756876228}
   - component: {fileID: 1756876230}
   - component: {fileID: 1756876229}
+  - component: {fileID: 1756876231}
   m_Layer: 9
   m_Name: Wall (46)
   m_TagString: Wall
@@ -18167,6 +19710,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1756876231
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1756876227}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1758658699
 GameObject:
   m_ObjectHideFlags: 0
@@ -18178,6 +19737,7 @@ GameObject:
   - component: {fileID: 1758658700}
   - component: {fileID: 1758658702}
   - component: {fileID: 1758658701}
+  - component: {fileID: 1758658703}
   m_Layer: 9
   m_Name: Wall (73)
   m_TagString: Wall
@@ -18306,6 +19866,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1758658703
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1758658699}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1760196756
 GameObject:
   m_ObjectHideFlags: 0
@@ -18317,6 +19893,7 @@ GameObject:
   - component: {fileID: 1760196757}
   - component: {fileID: 1760196759}
   - component: {fileID: 1760196758}
+  - component: {fileID: 1760196760}
   m_Layer: 9
   m_Name: Wall (106)
   m_TagString: Wall
@@ -18445,6 +20022,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1760196760
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1760196756}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1784377095
 GameObject:
   m_ObjectHideFlags: 0
@@ -18639,6 +20232,7 @@ GameObject:
   - component: {fileID: 1792474907}
   - component: {fileID: 1792474909}
   - component: {fileID: 1792474908}
+  - component: {fileID: 1792474910}
   m_Layer: 9
   m_Name: Wall (10)
   m_TagString: Wall
@@ -18767,6 +20361,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1792474910
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1792474906}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1796763263
 GameObject:
   m_ObjectHideFlags: 0
@@ -18778,6 +20388,7 @@ GameObject:
   - component: {fileID: 1796763264}
   - component: {fileID: 1796763266}
   - component: {fileID: 1796763265}
+  - component: {fileID: 1796763267}
   m_Layer: 9
   m_Name: Wall (52)
   m_TagString: Wall
@@ -18906,82 +20517,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
---- !u!1 &1801002258
-GameObject:
+--- !u!208 &1796763267
+NavMeshObstacle:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1801002259}
-  - component: {fileID: 1801002261}
-  - component: {fileID: 1801002260}
-  m_Layer: 5
-  m_Name: PhaseMarker
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &1801002259
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1801002258}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 886456656}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 5, y: 25}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1801002260
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1801002258}
+  m_GameObject: {fileID: 1796763263}
   m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 0
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
---- !u!222 &1801002261
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1801002258}
-  m_CullTransparentMesh: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1806169604
 GameObject:
   m_ObjectHideFlags: 0
@@ -18993,6 +20544,7 @@ GameObject:
   - component: {fileID: 1806169605}
   - component: {fileID: 1806169607}
   - component: {fileID: 1806169606}
+  - component: {fileID: 1806169608}
   m_Layer: 9
   m_Name: Wall (44)
   m_TagString: Wall
@@ -19121,71 +20673,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
---- !u!1001 &1827632090
-PrefabInstance:
+--- !u!208 &1806169608
+NavMeshObstacle:
   m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 2582595773893050726, guid: e7c95011ba958824ba918bf8700682a3, type: 3}
-      propertyPath: m_Name
-      value: EnemyB
-      objectReference: {fileID: 0}
-    - target: {fileID: 2582595773893050726, guid: e7c95011ba958824ba918bf8700682a3, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2587212021610713397, guid: e7c95011ba958824ba918bf8700682a3, type: 3}
-      propertyPath: m_IsTrigger
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8284535928021476045, guid: e7c95011ba958824ba918bf8700682a3, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 4.720692
-      objectReference: {fileID: 0}
-    - target: {fileID: 8284535928021476045, guid: e7c95011ba958824ba918bf8700682a3, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 10.088178
-      objectReference: {fileID: 0}
-    - target: {fileID: 8284535928021476045, guid: e7c95011ba958824ba918bf8700682a3, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8284535928021476045, guid: e7c95011ba958824ba918bf8700682a3, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8284535928021476045, guid: e7c95011ba958824ba918bf8700682a3, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8284535928021476045, guid: e7c95011ba958824ba918bf8700682a3, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8284535928021476045, guid: e7c95011ba958824ba918bf8700682a3, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8284535928021476045, guid: e7c95011ba958824ba918bf8700682a3, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8284535928021476045, guid: e7c95011ba958824ba918bf8700682a3, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8284535928021476045, guid: e7c95011ba958824ba918bf8700682a3, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: e7c95011ba958824ba918bf8700682a3, type: 3}
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1806169604}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1839540738
 GameObject:
   m_ObjectHideFlags: 0
@@ -19197,6 +20700,7 @@ GameObject:
   - component: {fileID: 1839540739}
   - component: {fileID: 1839540741}
   - component: {fileID: 1839540740}
+  - component: {fileID: 1839540742}
   m_Layer: 9
   m_Name: Wall (4)
   m_TagString: Wall
@@ -19325,6 +20829,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1839540742
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1839540738}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1865572812
 GameObject:
   m_ObjectHideFlags: 0
@@ -19336,6 +20856,7 @@ GameObject:
   - component: {fileID: 1865572813}
   - component: {fileID: 1865572815}
   - component: {fileID: 1865572814}
+  - component: {fileID: 1865572816}
   m_Layer: 9
   m_Name: Wall (19)
   m_TagString: Wall
@@ -19464,6 +20985,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1865572816
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1865572812}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1868839972
 GameObject:
   m_ObjectHideFlags: 0
@@ -19475,6 +21012,7 @@ GameObject:
   - component: {fileID: 1868839973}
   - component: {fileID: 1868839975}
   - component: {fileID: 1868839974}
+  - component: {fileID: 1868839976}
   m_Layer: 9
   m_Name: Wall (15)
   m_TagString: Wall
@@ -19603,6 +21141,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1868839976
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1868839972}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1875213797
 GameObject:
   m_ObjectHideFlags: 0
@@ -19614,6 +21168,7 @@ GameObject:
   - component: {fileID: 1875213798}
   - component: {fileID: 1875213800}
   - component: {fileID: 1875213799}
+  - component: {fileID: 1875213801}
   m_Layer: 9
   m_Name: Wall (53)
   m_TagString: Wall
@@ -19742,6 +21297,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1875213801
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1875213797}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1893117847
 GameObject:
   m_ObjectHideFlags: 0
@@ -19753,6 +21324,7 @@ GameObject:
   - component: {fileID: 1893117848}
   - component: {fileID: 1893117850}
   - component: {fileID: 1893117849}
+  - component: {fileID: 1893117851}
   m_Layer: 9
   m_Name: Wall (93)
   m_TagString: Wall
@@ -19881,6 +21453,57 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1893117851
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1893117847}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
+--- !u!1 &1903542185
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1903542186}
+  m_Layer: 0
+  m_Name: Spawners
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1903542186
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1903542185}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 775951944}
+  - {fileID: 963725559}
+  - {fileID: 871528447}
+  - {fileID: 1127965707}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1926437482
 GameObject:
   m_ObjectHideFlags: 0
@@ -19892,6 +21515,7 @@ GameObject:
   - component: {fileID: 1926437485}
   - component: {fileID: 1926437484}
   - component: {fileID: 1926437483}
+  - component: {fileID: 1926437486}
   m_Layer: 9
   m_Name: Wall (40)
   m_TagString: Wall
@@ -20020,6 +21644,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 503992380}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!208 &1926437486
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1926437482}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1939737705
 GameObject:
   m_ObjectHideFlags: 0
@@ -20137,6 +21777,7 @@ GameObject:
   - component: {fileID: 1945886586}
   - component: {fileID: 1945886588}
   - component: {fileID: 1945886587}
+  - component: {fileID: 1945886589}
   m_Layer: 9
   m_Name: Wall (61)
   m_TagString: Wall
@@ -20265,6 +21906,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &1945886589
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1945886585}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1975631182
 GameObject:
   m_ObjectHideFlags: 0
@@ -20276,6 +21933,7 @@ GameObject:
   - component: {fileID: 1975631185}
   - component: {fileID: 1975631184}
   - component: {fileID: 1975631183}
+  - component: {fileID: 1975631186}
   m_Layer: 9
   m_Name: Wall (39)
   m_TagString: Wall
@@ -20404,6 +22062,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 503992380}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!208 &1975631186
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1975631182}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1982720259
 GameObject:
   m_ObjectHideFlags: 0
@@ -20437,119 +22111,6 @@ Transform:
   - {fileID: 67469589}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &2039519365
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 2039519369}
-  - component: {fileID: 2039519368}
-  - component: {fileID: 2039519367}
-  - component: {fileID: 2039519366}
-  m_Layer: 10
-  m_Name: Floor
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!64 &2039519366
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2039519365}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 10210, guid: 0000000000000000e000000000000000, type: 0}
---- !u!23 &2039519367
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2039519365}
-  m_Enabled: 0
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: 9452ae1262a74094f8a68013fbcd1834, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_MaskInteraction: 0
-  m_AdditionalVertexStreams: {fileID: 0}
---- !u!33 &2039519368
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2039519365}
-  m_Mesh: {fileID: 10210, guid: 0000000000000000e000000000000000, type: 0}
---- !u!4 &2039519369
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2039519365}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 200, y: 200, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2066423928
 GameObject:
   m_ObjectHideFlags: 0
@@ -20561,6 +22122,7 @@ GameObject:
   - component: {fileID: 2066423929}
   - component: {fileID: 2066423931}
   - component: {fileID: 2066423930}
+  - component: {fileID: 2066423932}
   m_Layer: 9
   m_Name: Wall (79)
   m_TagString: Wall
@@ -20689,6 +22251,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &2066423932
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2066423928}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &2076244831
 GameObject:
   m_ObjectHideFlags: 0
@@ -20700,6 +22278,7 @@ GameObject:
   - component: {fileID: 2076244832}
   - component: {fileID: 2076244834}
   - component: {fileID: 2076244833}
+  - component: {fileID: 2076244835}
   m_Layer: 9
   m_Name: Wall (83)
   m_TagString: Wall
@@ -20828,6 +22407,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &2076244835
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2076244831}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &2109111215
 GameObject:
   m_ObjectHideFlags: 0
@@ -20839,6 +22434,7 @@ GameObject:
   - component: {fileID: 2109111216}
   - component: {fileID: 2109111218}
   - component: {fileID: 2109111217}
+  - component: {fileID: 2109111219}
   m_Layer: 9
   m_Name: Wall (7)
   m_TagString: Wall
@@ -20967,6 +22563,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &2109111219
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2109111215}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &2119936320
 GameObject:
   m_ObjectHideFlags: 0
@@ -20978,6 +22590,7 @@ GameObject:
   - component: {fileID: 2119936321}
   - component: {fileID: 2119936323}
   - component: {fileID: 2119936322}
+  - component: {fileID: 2119936324}
   m_Layer: 9
   m_Name: Wall (20)
   m_TagString: Wall
@@ -21106,6 +22719,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &2119936324
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2119936320}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &2132473734
 GameObject:
   m_ObjectHideFlags: 0
@@ -21117,6 +22746,7 @@ GameObject:
   - component: {fileID: 2132473735}
   - component: {fileID: 2132473737}
   - component: {fileID: 2132473736}
+  - component: {fileID: 2132473738}
   m_Layer: 9
   m_Name: Wall (54)
   m_TagString: Wall
@@ -21245,6 +22875,87 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!208 &2132473738
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2132473734}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.1}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
+--- !u!1001 &126789039196705487
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1903542186}
+    m_Modifications:
+    - target: {fileID: 1678731642309838981, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_Name
+      value: Spawner
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -7.99
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6866165391763331527, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7959310963081627725, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: minimumInterval
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7959310963081627725, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
+      propertyPath: startingInterval
+      value: 10
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 7fe51c1ea79bc27bfbf118da919ac072, type: 3}
 --- !u!1001 &306266444146710080
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -21306,6 +23017,261 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 308b2aac74ab0184c9022a7d0b9d1d3f, type: 3}
+--- !u!1001 &1661377848561504776
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1939737709}
+    m_Modifications:
+    - target: {fileID: 6208196517944364873, guid: 88b54384c9b47faea83e3f4b4438333e, type: 3}
+      propertyPath: m_Pivot.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6208196517944364873, guid: 88b54384c9b47faea83e3f4b4438333e, type: 3}
+      propertyPath: m_Pivot.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6208196517944364873, guid: 88b54384c9b47faea83e3f4b4438333e, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6208196517944364873, guid: 88b54384c9b47faea83e3f4b4438333e, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6208196517944364873, guid: 88b54384c9b47faea83e3f4b4438333e, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6208196517944364873, guid: 88b54384c9b47faea83e3f4b4438333e, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6208196517944364873, guid: 88b54384c9b47faea83e3f4b4438333e, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 400
+      objectReference: {fileID: 0}
+    - target: {fileID: 6208196517944364873, guid: 88b54384c9b47faea83e3f4b4438333e, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 6208196517944364873, guid: 88b54384c9b47faea83e3f4b4438333e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6208196517944364873, guid: 88b54384c9b47faea83e3f4b4438333e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6208196517944364873, guid: 88b54384c9b47faea83e3f4b4438333e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6208196517944364873, guid: 88b54384c9b47faea83e3f4b4438333e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6208196517944364873, guid: 88b54384c9b47faea83e3f4b4438333e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6208196517944364873, guid: 88b54384c9b47faea83e3f4b4438333e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6208196517944364873, guid: 88b54384c9b47faea83e3f4b4438333e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6208196517944364873, guid: 88b54384c9b47faea83e3f4b4438333e, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6208196517944364873, guid: 88b54384c9b47faea83e3f4b4438333e, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -35
+      objectReference: {fileID: 0}
+    - target: {fileID: 6208196517944364873, guid: 88b54384c9b47faea83e3f4b4438333e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6208196517944364873, guid: 88b54384c9b47faea83e3f4b4438333e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6208196517944364873, guid: 88b54384c9b47faea83e3f4b4438333e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7401621213396559215, guid: 88b54384c9b47faea83e3f4b4438333e, type: 3}
+      propertyPath: m_Name
+      value: PhaseBar
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 88b54384c9b47faea83e3f4b4438333e, type: 3}
+--- !u!1001 &2088071446025568754
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1939737709}
+    m_Modifications:
+    - target: {fileID: 7321027876576569041, guid: 9165ce9626b90e018909f77b8b692797, type: 3}
+      propertyPath: m_Name
+      value: SyncopationClock
+      objectReference: {fileID: 0}
+    - target: {fileID: 8660216443921807390, guid: 9165ce9626b90e018909f77b8b692797, type: 3}
+      propertyPath: m_Pivot.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8660216443921807390, guid: 9165ce9626b90e018909f77b8b692797, type: 3}
+      propertyPath: m_Pivot.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8660216443921807390, guid: 9165ce9626b90e018909f77b8b692797, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8660216443921807390, guid: 9165ce9626b90e018909f77b8b692797, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8660216443921807390, guid: 9165ce9626b90e018909f77b8b692797, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8660216443921807390, guid: 9165ce9626b90e018909f77b8b692797, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8660216443921807390, guid: 9165ce9626b90e018909f77b8b692797, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 48
+      objectReference: {fileID: 0}
+    - target: {fileID: 8660216443921807390, guid: 9165ce9626b90e018909f77b8b692797, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 48
+      objectReference: {fileID: 0}
+    - target: {fileID: 8660216443921807390, guid: 9165ce9626b90e018909f77b8b692797, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8660216443921807390, guid: 9165ce9626b90e018909f77b8b692797, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8660216443921807390, guid: 9165ce9626b90e018909f77b8b692797, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8660216443921807390, guid: 9165ce9626b90e018909f77b8b692797, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8660216443921807390, guid: 9165ce9626b90e018909f77b8b692797, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8660216443921807390, guid: 9165ce9626b90e018909f77b8b692797, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8660216443921807390, guid: 9165ce9626b90e018909f77b8b692797, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8660216443921807390, guid: 9165ce9626b90e018909f77b8b692797, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -35
+      objectReference: {fileID: 0}
+    - target: {fileID: 8660216443921807390, guid: 9165ce9626b90e018909f77b8b692797, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -35
+      objectReference: {fileID: 0}
+    - target: {fileID: 8660216443921807390, guid: 9165ce9626b90e018909f77b8b692797, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8660216443921807390, guid: 9165ce9626b90e018909f77b8b692797, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8660216443921807390, guid: 9165ce9626b90e018909f77b8b692797, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9165ce9626b90e018909f77b8b692797, type: 3}
+--- !u!1001 &4021384025590968253
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 791576682280536252, guid: d1ca737c75a61f131a8c58e296bbde75, type: 3}
+      propertyPath: m_Name
+      value: Main Camera
+      objectReference: {fileID: 0}
+    - target: {fileID: 3333925253285778280, guid: d1ca737c75a61f131a8c58e296bbde75, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3333925253285778280, guid: d1ca737c75a61f131a8c58e296bbde75, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3333925253285778280, guid: d1ca737c75a61f131a8c58e296bbde75, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -10
+      objectReference: {fileID: 0}
+    - target: {fileID: 3333925253285778280, guid: d1ca737c75a61f131a8c58e296bbde75, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3333925253285778280, guid: d1ca737c75a61f131a8c58e296bbde75, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3333925253285778280, guid: d1ca737c75a61f131a8c58e296bbde75, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3333925253285778280, guid: d1ca737c75a61f131a8c58e296bbde75, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3333925253285778280, guid: d1ca737c75a61f131a8c58e296bbde75, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3333925253285778280, guid: d1ca737c75a61f131a8c58e296bbde75, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3333925253285778280, guid: d1ca737c75a61f131a8c58e296bbde75, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7155594074215128931, guid: d1ca737c75a61f131a8c58e296bbde75, type: 3}
+      propertyPath: target
+      value: 
+      objectReference: {fileID: 96134745}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d1ca737c75a61f131a8c58e296bbde75, type: 3}
 --- !u!1001 &6710532193596752110
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -21407,21 +23373,78 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c4d029aec3ce0e7bab6e9dd589ba0e0f, type: 3}
+--- !u!1001 &8956310888468498397
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1255170173163818936, guid: 9bff3e8dae46e55008884095f68faffc, type: 3}
+      propertyPath: m_Name
+      value: Floor
+      objectReference: {fileID: 0}
+    - target: {fileID: 8492928678054448875, guid: 9bff3e8dae46e55008884095f68faffc, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8492928678054448875, guid: 9bff3e8dae46e55008884095f68faffc, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8492928678054448875, guid: 9bff3e8dae46e55008884095f68faffc, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8492928678054448875, guid: 9bff3e8dae46e55008884095f68faffc, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8492928678054448875, guid: 9bff3e8dae46e55008884095f68faffc, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8492928678054448875, guid: 9bff3e8dae46e55008884095f68faffc, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8492928678054448875, guid: 9bff3e8dae46e55008884095f68faffc, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8492928678054448875, guid: 9bff3e8dae46e55008884095f68faffc, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8492928678054448875, guid: 9bff3e8dae46e55008884095f68faffc, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8492928678054448875, guid: 9bff3e8dae46e55008884095f68faffc, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9bff3e8dae46e55008884095f68faffc, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
-  - {fileID: 2039519369}
+  - {fileID: 8956310888468498397}
   - {fileID: 619394802}
   - {fileID: 1481346352}
-  - {fileID: 519420032}
+  - {fileID: 4021384025590968253}
   - {fileID: 782247062}
   - {fileID: 1982720260}
   - {fileID: 1481206772}
   - {fileID: 1605248582}
   - {fileID: 503992380}
+  - {fileID: 89166054}
+  - {fileID: 1903542186}
   - {fileID: 306266444146710080}
-  - {fileID: 804275540}
-  - {fileID: 1827632090}
   - {fileID: 1939737709}
   - {fileID: 640102022}

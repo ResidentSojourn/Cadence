@@ -142,11 +142,13 @@ public class Player : MonoBehaviour
         audio_source.Play();
     }
 
-    private void OnTriggerEnter2D(Collider2D other)
+    private void OnCollisionEnter2D(Collision2D collision)
     {
         if (isDead) return;
 
-        if ((other.CompareTag("PhaseA") && !GameSystem.Instance.IsPhaseB()) || (other.CompareTag("PhaseB") && GameSystem.Instance.IsPhaseB()))
+        Collider2D collider = collision.collider;
+
+        if ((collider.CompareTag("PhaseA") && !GameSystem.Instance.IsPhaseB()) || (collider.CompareTag("PhaseB") && GameSystem.Instance.IsPhaseB()))
         {
             Die();
         }

@@ -203,8 +203,12 @@ public partial class GameSystem : MonoBehaviour
 
     private double game_time = 0; // Game timer since the beginning of the round
 
-    // Map Constants
-    [SerializeField] private AudioClip music;
+    [SerializeField, Min(1f)]
+    private float fullTimeSeconds = 180f;
+
+    public double time_in_seconds => GetGameTimeSeconds();
+
+    public float FULL_TIME => fullTimeSeconds;
 
     void Start()
     {
