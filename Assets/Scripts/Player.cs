@@ -61,6 +61,7 @@ public class Player : MonoBehaviour
     #endregion
 
     #region Health
+    
     [SerializeField, Min(1)] private int life = 5;
     [SerializeField, Min(0.1f)] private double failDuration = 5.0;
 
