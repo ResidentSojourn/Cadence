@@ -31,6 +31,8 @@ public class Spawner : MonoBehaviour
 
     private void Update()
     {
+        if (GameSystem.Instance.IsGameOver) return;
+
         double gameTime = GameSystem.Instance.time_in_seconds;
 
         // Calculate game progression (0 to 1).

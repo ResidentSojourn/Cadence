@@ -93,7 +93,7 @@ public class Enemy : MonoBehaviour
 
         if (collider.CompareTag("Projectile"))
         {
-            Destroy(collider);
+            Destroy(collider.gameObject);
             Destroy(gameObject);
         }
     }
