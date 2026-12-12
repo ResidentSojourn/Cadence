@@ -15,9 +15,16 @@ public class Enemy : MonoBehaviour
         nav_agent.updateUpAxis = false;
     }
 
-    // Update is called once per frame
+    private void Awake()
+    {
+        spriteRenderer = GetComponent<SpriteRenderer>();
+
+        originalAlpha = spriteRenderer.color.a;
+    }
+
     void Update()
     {
+        // Set target and rotation for navigation
         if (target != null)
         {
             nav_agent.SetDestination(target.position);
@@ -31,5 +38,48 @@ public class Enemy : MonoBehaviour
         {
             target = GameSystem.Instance.getPlayer().transform;
         }
+
+        // Set fade based on phase
+        currentAlpha = Mathf.MoveTowards(
+            currentAlpha,
+            targetAlpha,
+            fadeSpeed * Time.deltaTime
+        );
+
+        Color color = spriteRenderer.color;
+
+        // Preserve the original alpha and RGB tint.
+        color.a = originalAlpha * currentAlpha;
+
+        spriteRenderer.color = color;
     }
+
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        if (other.CompareTag("Projectile"))
+        {
+            Destroy(other);
+            Destroy(gameObject);
+        }
+    }
+
+    #region Fading
+    [Header("Appearance")]
+    [SerializeField, Range(0f, 1f)]
+    private float previewAlpha = 0.25f;
+
+    [SerializeField]
+    private float fadeSpeed = 4f;
+
+    private SpriteRenderer spriteRenderer;
+
+    private float originalAlpha;
+    private float currentAlpha = 1f;
+    private float targetAlpha = 1f;
+
+    public void SetPhaseActive(bool active)
+    {
+        targetAlpha = active ? 1f : previewAlpha;
+    }
+    #endregion
 }

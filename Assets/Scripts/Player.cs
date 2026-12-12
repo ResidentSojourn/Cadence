@@ -1,6 +1,4 @@
-using Unity.VisualScripting;
 using UnityEngine;
-using UnityEngine.Audio;
 using UnityEngine.InputSystem;
 [RequireComponent(typeof(AudioSource))]
 
@@ -28,8 +26,19 @@ public class Player : MonoBehaviour
     // Projectile Variables
     private bool nextFireLeft = true;
 
+    // Player death
+    [SerializeField] private GameObject deathScreen;
+    private bool isDead = false;
+
     private void Awake()
     {
+        // Check prefabs
+        if (projectile_prefab == null) Debug.LogError("Player does not have projectile prefab loaded!");
+        if (deathScreen == null) Debug.LogError("Player does not have death screen prefab loaded!");
+
+        // Set up death screen
+        deathScreen.SetActive(false);
+
         // Set up movement constants
         rb = GetComponent<Rigidbody2D>();
         controls = new PlayerInputActions();
@@ -47,6 +56,9 @@ public class Player : MonoBehaviour
 
         // Set audio source
         audio_source = GetComponent<AudioSource>();
+
+        // Set time scale
+        Time.timeScale = 1f;
     }
 
     private void Start()
@@ -67,6 +79,14 @@ public class Player : MonoBehaviour
 
     private void Update()
     {
+        // Check for restarting game
+        if (isDead && (Mouse.current.leftButton.wasPressedThisFrame || Mouse.current.rightButton.wasPressedThisFrame))
+        {
+            GameSystem.Instance.Restart();
+
+            return;
+        } else if (isDead) return;
+
         Vector3 mousePos = camera.ScreenToWorldPoint(Mouse.current.position.ReadValue());
         mousePos.z = 0f;
 
@@ -96,6 +116,8 @@ public class Player : MonoBehaviour
 
     private void FixedUpdate()
     {
+        if (isDead) return;
+
         rb.linearVelocity = moveInput * move_speed;
     }
 
@@ -119,4 +141,26 @@ public class Player : MonoBehaviour
         audio_source.clip = fire_sound;
         audio_source.Play();
     }
+
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        if (isDead) return;
+
+        if ((other.CompareTag("PhaseA") && !GameSystem.Instance.IsPhaseB()) || (other.CompareTag("PhaseB") && GameSystem.Instance.IsPhaseB()))
+        {
+            Die();
+        }
+    }
+
+    private void Die()
+    {
+        isDead = true;
+
+        deathScreen.SetActive(true);
+
+        Debug.Log("Player has died");
+
+        Time.timeScale = 0f; // Freeze the game
+    }
+
 }

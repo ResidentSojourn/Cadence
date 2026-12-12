@@ -7,6 +7,7 @@ TagManager:
   - Wall
   - PhaseA
   - PhaseB
+  - Projectile
   layers:
   - Default
   - TransparentFX
@@ -17,8 +18,8 @@ TagManager:
   - Projectile
   - ActiveEnemy
   - InactiveEnemy
-  - 
-  - 
+  - Walls
+  - Floor
   - 
   - 
   - 

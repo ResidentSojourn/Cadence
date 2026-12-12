@@ -176,6 +176,7 @@ MonoBehaviour:
   rotation_speed: 700
   projectile_prefab: {fileID: 3764363556768781024, guid: 87558019bab89c043bd987acef708193, type: 3}
   fire_sound: {fileID: 8300000, guid: bb4cf7b2cdf367e499d4aa336099aac7, type: 3}
+  deathScreen: {fileID: 0}
 --- !u!82 &-6144330662001429121
 AudioSource:
   m_ObjectHideFlags: 0
