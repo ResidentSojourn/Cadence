@@ -4,11 +4,11 @@ using UnityEngine.UI;
 [RequireComponent(typeof(Graphic))]
 public class BeatClockUI : MonoBehaviour
 {
-    [SerializeField] private Color inactiveColor =
-        new Color(0.3f, 0.3f, 0.3f, 0.5f);
+    [SerializeField, Tooltip("The color when the hit window is closed")]
+    private Color inactiveColor = new(0.3f, 0.3f, 0.3f, 0.5f);
 
-    [SerializeField] private Color activeColor =
-        Color.yellow;
+    [SerializeField, Tooltip("The color when the hit window is open")]
+    private Color activeColor = Color.yellow;
 
     private Graphic clockGraphic;
 

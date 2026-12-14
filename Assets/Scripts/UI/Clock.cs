@@ -13,14 +13,14 @@ public class TimeRemainingUI : MonoBehaviour
 
     private void Update()
     {
-        // Calculate remaining time.
+        // Calculate remaining time
         double remaining = System.Math.Max(
             0.0,
-            GameSystem.Instance.FULL_TIME -
-            GameSystem.Instance.time_in_seconds
+            GameSystem.Instance.K_FullTime -
+            GameSystem.Instance.TimeInSeconds
         );
 
-        // Convert to minutes and seconds.
+        // Convert to minutes and seconds
         int totalSeconds = Mathf.CeilToInt((float) remaining);
 
         if (totalSeconds <= 0)
@@ -32,7 +32,7 @@ public class TimeRemainingUI : MonoBehaviour
         int minutes = totalSeconds / 60;
         int seconds = totalSeconds % 60;
 
-        // Display as MM:SS.
+        // Display as MM:SS
         timerText.text = $"{minutes:00}:{seconds:00}";
     }
 }

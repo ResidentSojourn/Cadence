@@ -1,23 +1,23 @@
 using UnityEngine;
 using UnityEngine.AI;
-
 [RequireComponent(typeof(NavMeshAgent))]
 [RequireComponent(typeof(Rigidbody2D))]
+[RequireComponent(typeof(SpriteRenderer))]
 public class Enemy : MonoBehaviour
 {
     private Transform target;
-    private NavMeshAgent nav_agent;
-    private Rigidbody2D rb;
+    private NavMeshAgent navAgent;
+    private Rigidbody2D rigidbody;
 
     private void Awake()
     {
         // Navigation
-        nav_agent = GetComponent<NavMeshAgent>();
-        nav_agent.updatePosition = false;
-        nav_agent.updateRotation = false;
-        nav_agent.updateUpAxis = false;
+        navAgent = GetComponent<NavMeshAgent>();
+        navAgent.updatePosition = false;
+        navAgent.updateRotation = false;
+        navAgent.updateUpAxis = false;
 
-        rb = GetComponent<Rigidbody2D>();
+        rigidbody = GetComponent<Rigidbody2D>();
 
         // Set up fading for phasing
         spriteRenderer = GetComponent<SpriteRenderer>();
@@ -30,15 +30,15 @@ public class Enemy : MonoBehaviour
         // Set target for navigation
         if (target == null)
         {
-            if (GameSystem.Instance.getPlayer() != null)
+            if (GameSystem.Instance.GetPlayer() != null)
             {
-                target = GameSystem.Instance.getPlayer().transform;
+                target = GameSystem.Instance.GetPlayer().transform;
             }
         }
 
-        if (target != null && nav_agent.isOnNavMesh)
+        if (target != null && navAgent.isOnNavMesh)
         {
-            nav_agent.SetDestination(target.position);
+            navAgent.SetDestination(target.position);
         }
 
         // Set fade based on phase
@@ -57,24 +57,24 @@ public class Enemy : MonoBehaviour
 
     private void FixedUpdate()
     {
-        if (!nav_agent.isOnNavMesh || target == null)
+        // Reset velocity if lost
+        if (!navAgent.isOnNavMesh || target == null)
         {
-            rb.linearVelocity = Vector2.zero;
+            rigidbody.linearVelocity = Vector2.zero;
             return;
         }
 
-        // Synchronize NavMeshAgent with the physics position
-        nav_agent.nextPosition = new Vector3(
-            rb.position.x,
-            rb.position.y,
+        // Synchronize agent with the physics position
+        navAgent.nextPosition = new Vector3(
+            rigidbody.position.x,
+            rigidbody.position.y,
             transform.position.z
         );
 
-        // Get the desired movement from the NavMeshAgent
-        Vector3 desiredVelocity = nav_agent.desiredVelocity;
+        // Move rigid body according to navigation agent
+        Vector3 desiredVelocity = navAgent.desiredVelocity;
 
-        // Set Rigidbody2D to handle movement and collision
-        rb.linearVelocity = (Vector2) desiredVelocity;
+        rigidbody.linearVelocity = (Vector2) desiredVelocity;
 
         // Rotate towards player
         Vector2 direction = (Vector2) (target.position - transform.position);
@@ -83,7 +83,7 @@ public class Enemy : MonoBehaviour
         {
             float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
 
-            rb.MoveRotation(angle);
+            rigidbody.MoveRotation(angle);
         }
     }
 
@@ -99,11 +99,11 @@ public class Enemy : MonoBehaviour
     }
 
     #region Fading
-    [Header("Appearance")]
-    [SerializeField, Range(0f, 1f)]
-    private float previewAlpha = 0.25f;
+    [Header("Phase Changes")]
+    [SerializeField, Range(0f, 1f), Tooltip("The out-of-phase alpha value")]
+    private float previewAlpha = 0.1f;
 
-    [SerializeField]
+    [SerializeField, Range(0.1f, 10f), Tooltip("The speed at which the alpha value will change")]
     private float fadeSpeed = 4f;
 
     private SpriteRenderer spriteRenderer;
@@ -112,6 +112,10 @@ public class Enemy : MonoBehaviour
     private float currentAlpha = 1f;
     private float targetAlpha = 1f;
 
+    /// <summary>
+    /// Set the phase for this enemy's collisions and fading.
+    /// </summary>
+    /// <param name="active">Whether this enemy is in an active phase or not</param>
     public void SetPhaseActive(bool active)
     {
         targetAlpha = active ? 1f : previewAlpha;

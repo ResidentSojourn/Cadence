@@ -8,69 +8,80 @@ using UnityEngine.SceneManagement;
 public partial class GameSystem : MonoBehaviour
 {
     #region Syncopation
-    // Parameters
-    public float margin = 0.05f;
-
-    [Header("Tempo")]
-    [SerializeField, Min(1f)]
+    [Header("Syncopation")]
+    [SerializeField, Min(1f), Tooltip("The BPM at the very beginning of the level")]
     private float startBpm = 90f;
-
-    [SerializeField, Min(1f)]
+    [SerializeField, Min(1f), Tooltip("The BPM at the very end of the level")]
     private float maxBpm = 160f;
 
+    [SerializeField, Tooltip("Syncopate to triplet divisions instead of quarter note divisions")]
+    private bool threeTime = false;
+
+    [Range(0.01f, 1f), Tooltip("The margin for firing a shot on-beat")]
+    public float margin = 0.05f;
+
     public float CurrentBpm => (float) GetBpmAtGameTime(GetGameTimeSeconds());
-    [SerializeField] private bool three_time = false; // Use 6ths instead of 16ths if true
-    [SerializeField] private bool metronome = true;
 
-    // Variables
-    private int consecutive_hits = 0; // How many successful hits in a row have been executed
+    private int consecutiveHits = 0; // How many successful hits in a row have been executed
 
-    // Calculate the BPM at a particular game time
+    /// <summary>
+    /// Calculate the current BPM for a particular game time.
+    /// </summary>
+    /// <param name="time">The game time to find the BPM for.</param>
+    /// <returns>The BPM at the given game time.</returns>
     private double GetBpmAtGameTime(double time)
     {
         double progress = Math.Max(
             0.0,
-            Math.Min(1.0, time / FULL_TIME)
+            Math.Min(1.0, time / K_FullTime)
         );
 
         return startBpm + (maxBpm - startBpm) * progress;
     }
 
-    // Convert game time into cumulative quarter-note beats
+    /// <summary>
+    /// Get the amount of cumulative beats based on the game time.
+    /// </summary>
+    /// <param name="time">The game time to find the cumulative beats for.</param>
+    /// <returns>The amount of beats cumulated for the given game time.</returns>
     private double GetBeatPosition(double time)
     {
         double t = Math.Max(0.0, time);
-        double rampTime = Math.Min(t, FULL_TIME);
+        double rampTime = Math.Min(t, K_FullTime);
 
         double bpmChange = maxBpm - startBpm;
 
         // Calculate beats
         double beats =
             (startBpm * rampTime +
-            0.5 * bpmChange * rampTime * rampTime / FULL_TIME) / 60.0;
+            0.5 * bpmChange * rampTime * rampTime / K_FullTime) / 60.0;
 
         // After FULL_TIME, continue at maximum BPM.
-        if (t > FULL_TIME)
+        if (t > K_FullTime)
         {
-            beats += maxBpm * (t - FULL_TIME) / 60.0;
+            beats += maxBpm * (t - K_FullTime) / 60.0;
         }
 
         return beats;
     }
 
-    // Convert a cumulative beat position back into game time
+    /// <summary>
+    /// Get a cumulative beat position back into game time.
+    /// </summary>
+    /// <param name="beatPosition">The position of the beats.</param>
+    /// <returns>The game time for the given beat position.</returns>
     private double GetGameTimeAtBeat(double beatPosition)
     {
         double bpmChange = maxBpm - startBpm;
 
         double beatsAtEnd =
-            (startBpm + maxBpm) * 0.5 * FULL_TIME / 60.0;
+            (startBpm + maxBpm) * 0.5 * K_FullTime / 60.0;
 
         double target = beatPosition * 60.0;
 
         if (beatPosition >= beatsAtEnd)
         {
-            return FULL_TIME +
+            return K_FullTime +
                 (beatPosition - beatsAtEnd) * 60.0 / maxBpm;
         }
 
@@ -83,20 +94,26 @@ public partial class GameSystem : MonoBehaviour
         // Invert the integrated linear BPM curve
         double discriminant =
             startBpm * startBpm +
-            2.0 * bpmChange * target / FULL_TIME;
+            2.0 * bpmChange * target / K_FullTime;
 
         double root = Math.Sqrt(Math.Max(0.0, discriminant));
 
         return (2.0 * target) / (startBpm + root);
     }
 
-    // Number of quarter-note beats between successful shot opportunities.
+    /// <summary>
+    /// Get the number of beats between successful shot opportunities.
+    /// </summary>
+    /// <returns>The number of beats between successful shot opportunities.</returns>
     private double GetBeatsPerHit()
     {
-        return three_time ? 2.0 / 3.0 : 1.0;
+        return threeTime ? 2.0 / 3.0 : 1.0;
     }
 
-    // Returns whether a shot can currently be successfully made
+    /// <summary>
+    /// Determines whether a shot can currently be successfully made.
+    /// </summary>
+    /// <returns>Whether a shot can be successfully made based on current game time.</returns>
     public bool IsHitWindowOpen()
     {
         double time = GetGameTimeSeconds();
@@ -108,7 +125,7 @@ public partial class GameSystem : MonoBehaviour
             GetBeatPosition(time) / beatsPerHit;
 
         // Find the previous and next beat positions
-        long previousTick = (long)Math.Floor(tickPosition);
+        long previousTick = (long) Math.Floor(tickPosition);
         long nextTick = previousTick + 1;
 
         // Convert those beat positions into game times.
@@ -129,18 +146,26 @@ public partial class GameSystem : MonoBehaviour
         return distance < margin;
     }
 
-    // Returns how many consecutive hits have been made
+    /// <summary>
+    /// Attempt to hit beat, resetting consecutive hits to zero if missing or incrementing if successful.
+    /// </summary>
+    /// <returns>The amount of successful consecutive hits including this one.</returns>
     public int HitBeat()
     {
         if (IsHitWindowOpen())
-            return ++consecutive_hits;
+            return ++consecutiveHits;
 
-        return consecutive_hits = 0;
+        return consecutiveHits = 0;
     }
     #endregion
 
     #region Metronome
-    [SerializeField] private AudioClip metronome_sound;
+    [Header("Metronome")]
+    [SerializeField, Tooltip("The audio clip for the metronome's click - do not use audio with empty time at the beginning!")]
+    private AudioClip metronomeClip;
+
+    [SerializeField, Tooltip("Sound the metronome")]
+    private bool metronomeSound = true;
 
     // DSP audio clock
     private double dspStartTime;
@@ -149,11 +174,15 @@ public partial class GameSystem : MonoBehaviour
     private bool dspClockPaused = false;
 
     // Scheduling
-    private AudioSource metronome_audio_1, metronome_audio_2;
+    private AudioSource metronomeAudio1, metronomeAudio2;
     private long nextMetronomeTickIndex = 0;
 
-    private const double scheduleAheadSeconds = 0.2;
+    private const double k_scheduleAheadSeconds = 0.2;
 
+    /// <summary>
+    /// Get the current game time in seconds based on the DSP clock.
+    /// </summary>
+    /// <returns>The current game time in seconds.</returns>
     private double GetGameTimeSeconds()
     {
         double now = dspClockPaused
@@ -166,9 +195,12 @@ public partial class GameSystem : MonoBehaviour
         );
     }
 
+    /// <summary>
+    /// Schedules the upcoming metronome ticks in the DSP clock.
+    /// </summary>
     private void ScheduleMetronome()
     {
-        if (!metronome || metronome_sound == null)
+        if (!metronomeSound || metronomeClip == null)
             return;
 
         double beatsPerHit = GetBeatsPerHit();
@@ -192,7 +224,7 @@ public partial class GameSystem : MonoBehaviour
                 tickGameTime;
 
             // Only schedule within our lookahead window
-            if (tickDspTime > now + scheduleAheadSeconds)
+            if (tickDspTime > now + k_scheduleAheadSeconds)
                 break;
 
             // Don't play missed ticks late.
@@ -200,10 +232,10 @@ public partial class GameSystem : MonoBehaviour
             {
                 AudioSource source =
                     nextMetronomeTickIndex % 2 == 0
-                        ? metronome_audio_1
-                        : metronome_audio_2;
+                        ? metronomeAudio1
+                        : metronomeAudio2;
 
-                source.clip = metronome_sound;
+                source.clip = metronomeClip;
 
                 source.PlayScheduled(tickDspTime);
             }
@@ -213,38 +245,30 @@ public partial class GameSystem : MonoBehaviour
     }
     #endregion
 
-    #region Player
-    private GameObject player;
-
-    public GameObject getPlayer()
-    {
-        return player;
-    }
-
-    public void setPlayer(GameObject p)
-    {
-        player = p;
-    }
-    #endregion
-
     #region Phasing
-    // Variables
-    private bool currentPhaseB = false; // false = A, true = B
+    [Header("Phasing")]
+    [SerializeField, Min(1), Tooltip("The length of a phase in units of measures")]
+    private int phaseLength = 4;
 
+    private bool phaseB = false;
+
+    /// <summary>
+    /// Get if the current phase is phase B.
+    /// </summary>
+    /// <returns>True if the game is currently in phase B, false if in phase A.</returns>
     public bool IsPhaseB()
     {
-        return currentPhaseB;
+        return phaseB;
     }
+    
 
-    // Constants
-    private const int FOUR_BEAT_DIVISION = 4;
-    private const int THREE_BEAT_DIVISION = 6;
-    [SerializeField] private int phase_length = 4; // Measured in measures
-
-    // Returns progress through the current phase (0 to 1)
+    /// <summary>
+    /// Get the progress through the current phase, ranging from 0 to 1.
+    /// </summary>
+    /// <returns>The progress from 0 to 1 through the current phase.</returns>
     public double GetPhaseProgress()
     {
-        double beatsPerPhase = 4.0 * phase_length;
+        double beatsPerPhase = 4.0 * phaseLength;
 
         if (beatsPerPhase <= 0)
             return 0.0;
@@ -254,18 +278,19 @@ public partial class GameSystem : MonoBehaviour
         return (beats % beatsPerPhase) / beatsPerPhase;
     }
 
-    // Changes phases according to the parameter
+    /// <summary>
+    /// Change phases.
+    /// </summary>
+    /// <param name="phaseB">True to turn to phase B, false to turn to phase A.</param>
     private void ChangePhase(bool phaseB)
     {
-        currentPhaseB = phaseB;
+        this.phaseB = phaseB;
 
         // Phase A enemies
         foreach (GameObject obj in GameObject.FindGameObjectsWithTag("PhaseA"))
         {
-            Enemy e =
-                obj.GetComponent<Enemy>();
-
-            if (e != null)
+            
+            if (obj.TryGetComponent<Enemy>(out var e))
                 e.SetPhaseActive(!phaseB);
 
             obj.layer = LayerMask.NameToLayer(
@@ -276,10 +301,8 @@ public partial class GameSystem : MonoBehaviour
         // Phase B enemies
         foreach (GameObject obj in GameObject.FindGameObjectsWithTag("PhaseB"))
         {
-            Enemy e =
-                obj.GetComponent<Enemy>();
-
-            if (e != null)
+            
+            if (obj.TryGetComponent<Enemy>(out var e))
                 e.SetPhaseActive(phaseB);
 
             obj.layer = LayerMask.NameToLayer(
@@ -289,13 +312,40 @@ public partial class GameSystem : MonoBehaviour
     }
     #endregion
 
+    #region Player
+    private GameObject player;
+
+    /// <summary>
+    /// Get the player's GameObject.
+    /// </summary>
+    /// <returns>The GameObject for the player.</returns>
+    public GameObject GetPlayer()
+    {
+        return player;
+    }
+
+    /// <summary>
+    /// Set the player's GameObject.
+    /// </summary>
+    /// <param name="p">The player's GameObject.</param>
+    public void SetPlayer(GameObject p)
+    {
+        player = p;
+    }
+    #endregion
+
     #region Win
-    [SerializeField] private GameObject winScreen;
+    [Header("Scene")]
+    [SerializeField, Tooltip("The win screen to be displayed on victory")]
+    private GameObject winScreen;
 
     private bool gameWon = false;
 
     public bool IsGameOver => gameWon;
 
+    /// <summary>
+    /// Makes visible the win screen, pauses metronomes and game mechanics, kills enemies and stops spawners.
+    /// </summary>
     private void Win()
     {
         if (gameWon) return;
@@ -307,8 +357,8 @@ public partial class GameSystem : MonoBehaviour
         Debug.Log("Player won");
 
         // Stop the metronome
-        metronome_audio_1.Stop();
-        metronome_audio_2.Stop();
+        metronomeAudio1.Stop();
+        metronomeAudio2.Stop();
 
         // Destroy all enemies
         foreach (GameObject enemy in GameObject.FindGameObjectsWithTag("PhaseA"))
@@ -320,24 +370,24 @@ public partial class GameSystem : MonoBehaviour
             Destroy(enemy);
         }
 
-        metronome = false;
+        metronomeSound = false;
     }
     #endregion
 
-    public static GameSystem Instance { get; private set; } // Singleton implementation
+    public static GameSystem Instance { get; private set; } // Singleton implementation of script
 
-    private double game_time = 0; // Game timer since the beginning of the round
+    private double gameTime = 0; // Game time since the beginning of the round
 
-    [SerializeField, Min(1f)]
-    private float fullTimeSeconds = 180f;
+    [SerializeField, Min(1f), Tooltip("The length of the level in seconds")]
+    private float fullTimeSeconds = 300f;
 
-    public double time_in_seconds => GetGameTimeSeconds();
+    public double TimeInSeconds => GetGameTimeSeconds();
 
-    public float FULL_TIME => fullTimeSeconds;
+    public float K_FullTime => fullTimeSeconds;
 
     void Start()
     {
-        ChangePhase(currentPhaseB);
+        ChangePhase(phaseB);
     }
 
     void Awake()
@@ -351,10 +401,10 @@ public partial class GameSystem : MonoBehaviour
         Instance = this;
 
         // Set audio source
-        metronome_audio_1 = GetComponent<AudioSource>();
+        metronomeAudio1 = GetComponent<AudioSource>();
 
-        metronome_audio_1.playOnAwake = false;
-        metronome_audio_1.loop = false;
+        metronomeAudio1.playOnAwake = false;
+        metronomeAudio1.loop = false;
 
         // Set up second audio source for alternating metronome clicks
         GameObject secondSource =
@@ -362,21 +412,21 @@ public partial class GameSystem : MonoBehaviour
 
         secondSource.transform.SetParent(transform, false);
 
-        metronome_audio_2 =
+        metronomeAudio2 =
             secondSource.AddComponent<AudioSource>();
 
-        metronome_audio_2.playOnAwake = false;
-        metronome_audio_2.loop = false;
+        metronomeAudio2.playOnAwake = false;
+        metronomeAudio2.loop = false;
 
-        metronome_audio_2.volume = metronome_audio_1.volume;
-        metronome_audio_2.pitch = metronome_audio_1.pitch;
-        metronome_audio_2.spatialBlend = metronome_audio_1.spatialBlend;
-        metronome_audio_2.outputAudioMixerGroup =
-            metronome_audio_1.outputAudioMixerGroup;
+        metronomeAudio2.volume = metronomeAudio1.volume;
+        metronomeAudio2.pitch = metronomeAudio1.pitch;
+        metronomeAudio2.spatialBlend = metronomeAudio1.spatialBlend;
+        metronomeAudio2.outputAudioMixerGroup =
+            metronomeAudio1.outputAudioMixerGroup;
 
         // Start the game clock slightly in the future,
         // giving the audio system time to schedule the first click.
-        dspStartTime = AudioSettings.dspTime + scheduleAheadSeconds;
+        dspStartTime = AudioSettings.dspTime + k_scheduleAheadSeconds;
 
         // Set up the winScreen
         winScreen.SetActive(false);
@@ -392,8 +442,8 @@ public partial class GameSystem : MonoBehaviour
                 dspClockPaused = true;
                 pauseStartedAt = AudioSettings.dspTime;
 
-                metronome_audio_1.Stop();
-                metronome_audio_2.Stop();
+                metronomeAudio1.Stop();
+                metronomeAudio2.Stop();
             }
 
             return;
@@ -415,18 +465,18 @@ public partial class GameSystem : MonoBehaviour
         }
 
         // Update game time using the audio clock
-        game_time = GetGameTimeSeconds();
+        gameTime = GetGameTimeSeconds();
 
         // Phasing
         int phase = (int)Math.Floor(
-            GetBeatPosition(game_time) / (4.0 * phase_length)
+            GetBeatPosition(gameTime) / (4.0 * phaseLength)
         );
 
-        if (currentPhaseB && phase % 2 == 0)
+        if (phaseB && phase % 2 == 0)
         {
             ChangePhase(false);
         }
-        else if (!currentPhaseB && phase % 2 == 1)
+        else if (!phaseB && phase % 2 == 1)
         {
             ChangePhase(true);
         }
@@ -435,15 +485,18 @@ public partial class GameSystem : MonoBehaviour
         ScheduleMetronome();
 
         // Update game time using the audio clock
-        game_time = GetGameTimeSeconds();
+        gameTime = GetGameTimeSeconds();
 
-        if (game_time >= FULL_TIME)
+        if (gameTime >= K_FullTime)
         {
             Win();
             return;
         }
     }
 
+    /// <summary>
+    /// Restart the current scene
+    /// </summary>
     public void Restart()
     {
         // Restore normal game speed

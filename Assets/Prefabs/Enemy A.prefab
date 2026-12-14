@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1 &2582595773893050726
+--- !u!1 &3457664664667617253
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -8,26 +8,26 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 8284535928021476045}
-  - component: {fileID: 7217628001020042943}
-  - component: {fileID: 4712930387882324126}
-  - component: {fileID: 2801195443190776126}
-  - component: {fileID: -3789249735757991215}
-  - component: {fileID: 2587212021610713397}
-  m_Layer: 8
-  m_Name: EnemyB
-  m_TagString: PhaseB
+  - component: {fileID: 797349106896698906}
+  - component: {fileID: 649566065349375999}
+  - component: {fileID: -2290465618060883135}
+  - component: {fileID: 6141842829262670534}
+  - component: {fileID: 3054736120121904333}
+  - component: {fileID: -3351827830316459324}
+  m_Layer: 7
+  m_Name: Enemy A
+  m_TagString: PhaseA
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &8284535928021476045
+--- !u!4 &797349106896698906
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2582595773893050726}
+  m_GameObject: {fileID: 3457664664667617253}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
@@ -36,14 +36,14 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!212 &7217628001020042943
+--- !u!212 &649566065349375999
 SpriteRenderer:
   serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2582595773893050726}
+  m_GameObject: {fileID: 3457664664667617253}
   m_Enabled: 1
   m_CastShadows: 0
   m_ReceiveShadows: 0
@@ -86,7 +86,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 0, g: 0.31493092, b: 1, a: 1}
+  m_Color: {r: 1, g: 0, b: 0, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -96,27 +96,27 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
---- !u!114 &4712930387882324126
+--- !u!114 &-2290465618060883135
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2582595773893050726}
+  m_GameObject: {fileID: 3457664664667617253}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 87c87cb82934df34c8956cd497f2ad61, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Enemy
-  previewAlpha: 0.25
+  m_EditorClassIdentifier: '::'
+  previewAlpha: 0.1
   fadeSpeed: 4
---- !u!195 &2801195443190776126
+--- !u!195 &6141842829262670534
 NavMeshAgent:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2582595773893050726}
+  m_GameObject: {fileID: 3457664664667617253}
   m_Enabled: 1
   m_AgentTypeID: 0
   m_Radius: 0.75
@@ -132,14 +132,14 @@ NavMeshAgent:
   m_BaseOffset: 0.5
   m_WalkableMask: 4294967295
   m_ObstacleAvoidanceType: 4
---- !u!50 &-3789249735757991215
+--- !u!50 &3054736120121904333
 Rigidbody2D:
   serializedVersion: 5
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2582595773893050726}
+  m_GameObject: {fileID: 3457664664667617253}
   m_BodyType: 0
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
@@ -159,13 +159,13 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 1
   m_Constraints: 4
---- !u!61 &2587212021610713397
+--- !u!61 &-3351827830316459324
 BoxCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2582595773893050726}
+  m_GameObject: {fileID: 3457664664667617253}
   m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
